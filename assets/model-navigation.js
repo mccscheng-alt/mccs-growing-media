@@ -1,0 +1,65 @@
+(() => {
+  const chinese = document.documentElement.lang.toLowerCase().startsWith('zh');
+  const locale = chinese ? 'cn' : document.documentElement.lang.toLowerCase().split('-')[0];
+  const prefix = locale === 'en' ? '' : '/' + locale;
+  Promise.all(['/assets/model-pages.json','/assets/model-card-locales.json'].map(url=>fetch(url).then(response=>{
+    if (!response.ok) throw new Error('Model information unavailable');
+    return response.json();
+  }))).then(([models,locales]) => {
+    const allowed = new Set(models);
+    const copy = locales[locale];
+    const grid = document.getElementById('productMatrix');
+    function linkCards() {
+      if (!grid) return;
+      grid.querySelectorAll('article[id]').forEach(card => {
+        const model = card.id.toUpperCase();
+        if (!allowed.has(model)) return;
+        const heading = card.querySelector('h2');
+        if (heading && !heading.querySelector('a')) {
+          const link = document.createElement('a');
+          link.href = prefix + '/products/' + card.id + '/';
+          link.textContent = copy ? copy.models[model][0] : heading.textContent;
+          heading.replaceChildren(link);
+        }
+        const inquiry = card.querySelector('a.btn-primary');
+        if (inquiry) inquiry.href = prefix + '/contact/#model=' + encodeURIComponent(model);
+        const image = card.querySelector('img');
+        if (image && heading) image.alt = model + ' ' + heading.textContent;
+        if (copy) {
+          const description = card.querySelector('.matrix-body > p');
+          if (description) description.textContent = copy.models[model][1];
+          const values = card.querySelectorAll('dl dd');
+          if (values[2]) values[2].textContent = model === 'CF-2735' ? copy.tray2735 : copy.tray;
+          if (values[3]) values[3].textContent = copy.models[model][1];
+        }
+      });
+    }
+    if (grid) {
+      linkCards();
+      new MutationObserver(linkCards).observe(grid, {childList:true});
+    }
+    const form = document.getElementById('quoteForm');
+    const model = new URLSearchParams(location.search || location.hash.slice(1)).get('model');
+    if (!form || !allowed.has(model)) return;
+    document.querySelectorAll('.language-switcher a[lang], .language-switcher select option').forEach(option => {
+      const value = option.tagName === 'A' ? option.getAttribute('href') : option.value;
+      const destination = new URL(value, location.origin);
+      if (destination.origin !== location.origin || !/\/contact\/$/.test(destination.pathname)) return;
+      destination.hash = 'model=' + encodeURIComponent(model);
+      const route = destination.pathname + destination.search + destination.hash;
+      if (option.tagName === 'A') option.setAttribute('href', route);
+      else option.value = route;
+    });
+    const field = document.createElement('input');
+    field.type = 'hidden'; field.name = 'requested_model'; field.value = model;
+    form.appendChild(field);
+    const context = document.createElement('p');
+    context.className = 'model-request-context';
+    context.textContent = (copy ? copy.requested : chinese ? '咨询型号：' : 'Requested model: ') + model;
+    form.prepend(context);
+    const message = form.querySelector('[name="message"]');
+    if (message && !message.value) message.value = copy ? copy.inquiry.replace('{model}',model) : chinese
+      ? '我想了解 ' + model + ' 的样品与适配。作物：\n穴盘或支撑件：\n目的地：\n预计数量：'
+      : 'Please help me evaluate ' + model + '.\nCrop:\nTray or holder:\nDestination:\nExpected quantity:';
+  }).catch(() => {});
+})();

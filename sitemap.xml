@@ -1,86 +1,142 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.mccsgrowingmedia.com/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/products/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/products/conical-plugs/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/sample-shipping/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/private-label/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/contact/</loc><lastmod>2026-11-24</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://www.mccsgrowingmedia.com/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/products/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/products/conical-plugs/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/sample-shipping/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/private-label/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/contact/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/insights/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/middle-east/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/about/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/applications/72-cell-cutting-propagation-plugs/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/applications/automated-transplanter-grow-plugs/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/middle-east/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/about/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/applications/72-cell-cutting-propagation-plugs/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/applications/automated-transplanter-grow-plugs/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/applications/cannabis-clone-propagation-plugs/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/applications/commercial-greenhouse-propagation-plugs/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/applications/hydroponic-lettuce-grow-plugs/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/applications/private-label-grow-plug-manufacturer/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/applications/commercial-greenhouse-propagation-plugs/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/applications/hydroponic-lettuce-grow-plugs/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/applications/private-label-grow-plug-manufacturer/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/applications/root-development-gallery/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/applications/tissue-culture-acclimatization-plugs/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/ar/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/ar/about/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/ar/contact/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/ar/global-partners/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/applications/tissue-culture-acclimatization-plugs/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/about/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/contact/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/global-partners/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/ar/insights/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/ar/insights/cutting-propagation-root-observations/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/ar/insights/propagation-plug-wetting-transplant-root-guide/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/insights/cutting-propagation-root-observations/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/insights/propagation-plug-wetting-transplant-root-guide/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/ar/insights/strawberry-runner-propagation-plugs/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/ar/insights/yunnan-rooted-cuttings-molded-plugs/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/ar/private-label/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/ar/products/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/ar/sample-shipping/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/ar/technical-evidence/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/cn/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/cn/about/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/cn/applications/automated-transplanter-grow-plugs/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/cn/applications/hydroponic-lettuce-grow-plugs/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/cn/contact/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/cn/global-partners/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/insights/yunnan-rooted-cuttings-molded-plugs/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/private-label/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/products/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/products/cf-005/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-005-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/products/cf-006/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-006-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/products/cf-060/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-060-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/products/cf-060b/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-060B-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/products/cf-072/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-072-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/products/cf-128/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-128-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/products/cf-128b/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-128B-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/products/cf-167/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-167-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/products/cf-200/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-200-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/products/cf-2735/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-2735-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/products/cf-3038/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-3038-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/products/cf-3038b/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-3038B-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/products/cf-3545/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-3545-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/products/cf-5050/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-5050-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/sample-shipping/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/ar/technical-evidence/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/about/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/applications/automated-transplanter-grow-plugs/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/applications/hydroponic-lettuce-grow-plugs/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/contact/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/global-partners/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/cn/insights/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/cn/insights/cutting-propagation-root-observations/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/cn/insights/hydroponic-grow-plug-guide/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/cn/insights/propagation-plug-wetting-transplant-root-guide/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/insights/cutting-propagation-root-observations/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/insights/hydroponic-grow-plug-guide/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/insights/propagation-plug-wetting-transplant-root-guide/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/cn/insights/strawberry-runner-propagation-plugs/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/cn/insights/substrate-plug-ec-ph-testing-protocol/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/cn/insights/yunnan-rooted-cuttings-molded-plugs/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/cn/middle-east/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/cn/private-label/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/cn/products/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/cn/products/conical-plugs/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/cn/sample-shipping/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/cn/technical-evidence/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/insights/substrate-plug-ec-ph-testing-protocol/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/insights/yunnan-rooted-cuttings-molded-plugs/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/middle-east/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/private-label/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/products/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/products/cf-005/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-005-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/products/cf-006/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-006-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/products/cf-060/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-060-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/products/cf-060b/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-060B-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/products/cf-072/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-072-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/products/cf-128/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-128-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/products/cf-128b/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-128B-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/products/cf-167/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-167-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/products/cf-200/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-200-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/products/cf-2735/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-2735-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/products/cf-3038/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-3038-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/products/cf-3038b/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-3038B-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/products/cf-3545/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-3545-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/products/cf-5050/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-5050-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/products/conical-plugs/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/sample-shipping/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/cn/technical-evidence/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/cn/use-guide/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/es/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/es/about/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/es/contact/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/es/global-partners/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/about/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/contact/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/global-partners/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/es/insights/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/es/insights/cutting-propagation-root-observations/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/es/insights/propagation-plug-wetting-transplant-root-guide/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/insights/cutting-propagation-root-observations/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/insights/propagation-plug-wetting-transplant-root-guide/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/es/insights/strawberry-runner-propagation-plugs/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/es/insights/yunnan-rooted-cuttings-molded-plugs/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/es/private-label/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/es/products/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/es/sample-shipping/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/es/technical-evidence/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/insights/yunnan-rooted-cuttings-molded-plugs/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/private-label/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/products/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/products/cf-005/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-005-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/products/cf-006/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-006-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/products/cf-060/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-060-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/products/cf-060b/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-060B-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/products/cf-072/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-072-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/products/cf-128/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-128-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/products/cf-128b/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-128B-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/products/cf-167/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-167-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/products/cf-200/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-200-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/products/cf-2735/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-2735-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/products/cf-3038/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-3038-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/products/cf-3038b/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-3038B-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/products/cf-3545/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-3545-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/products/cf-5050/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-5050-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/sample-shipping/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/es/technical-evidence/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/global-partners/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/insights/commercial-greenhouse-substrate-plug-evaluation-checklist/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/insights/commercial-greenhouse-substrate-plug-evaluation-checklist/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/insights/cutting-propagation-root-observations/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/insights/grow-plug-tray-fit-automation-protocol/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/insights/grow-plug-tray-fit-automation-protocol/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/insights/how-to-choose-substrate-plugs/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/insights/how-to-evaluate-tray-fit/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/insights/hydroponic-grow-plug-guide/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/insights/hydroponic-grow-plug-guide/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/insights/mccs-vs-traditional-substrate/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/insights/middle-east-water-saving-substrate/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/insights/north-america-hydroponic-grow-plugs/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/insights/north-america-hydroponic-grow-plugs/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/insights/private-label-seed-starter-checklist/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/insights/propagation-plug-wetting-transplant-root-guide/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/insights/rockwool-alternative-for-retail-kits/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/insights/sample-to-bulk-shipping-guide/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/insights/saudi-greenhouse-substrate-sourcing-2026/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/insights/saudi-greenhouse-substrate-trial-protocol/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/insights/saudi-greenhouse-substrate-sourcing-2026/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/insights/saudi-greenhouse-substrate-trial-protocol/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/insights/strawberry-runner-propagation-plugs/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://www.mccsgrowingmedia.com/insights/substrate-plug-ec-ph-testing-protocol/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/insights/substrate-plug-ec-ph-testing-protocol/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://www.mccsgrowingmedia.com/insights/yunnan-rooted-cuttings-molded-plugs/</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://www.mccsgrowingmedia.com/products/cf-005/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-005-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/products/cf-006/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-006-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/products/cf-060/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-060-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/products/cf-060b/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-060B-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/products/cf-072/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-072-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/products/cf-128/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-128-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/products/cf-128b/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-128B-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/products/cf-167/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-167-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/products/cf-200/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-200-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/products/cf-2735/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-2735-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/products/cf-3038/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-3038-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/products/cf-3038b/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-3038B-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/products/cf-3545/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-3545-factory.webp</image:loc></image:image></url>
+  <url><loc>https://www.mccsgrowingmedia.com/products/cf-5050/</loc><lastmod>2026-12-03</lastmod><image:image><image:loc>https://www.mccsgrowingmedia.com/assets/products/CF-5050-factory.webp</image:loc></image:image></url>
   <url><loc>https://www.mccsgrowingmedia.com/technical-evidence/</loc><lastmod>2026-11-24</lastmod></url>
 </urlset>

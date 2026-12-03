@@ -312,7 +312,6 @@ def main() -> int:
         if re.search(r'name=["\']whatsapp["\'][^>]*\brequired\b', html, re.IGNORECASE):
             add_issue(issues, "ERROR", relative, "WhatsApp must remain optional on buyer inquiry forms")
         for prohibited in (
-            "CF-2735",
             "used across ZY formats",
             "compare ZY dimensions",
             "plugs cónicos ZY",

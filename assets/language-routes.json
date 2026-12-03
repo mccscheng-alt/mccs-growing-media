@@ -1507,5 +1507,1237 @@
       "label": "EN",
       "href": "/insights/strawberry-runner-propagation-plugs/"
     }
+  ],
+  "/products/cf-128/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-128/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-128/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-128/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-128/"
+    }
+  ],
+  "/products/cf-072/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-072/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-072/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-072/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-072/"
+    }
+  ],
+  "/products/cf-2735/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-2735/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-2735/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-2735/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-2735/"
+    }
+  ],
+  "/products/cf-5050/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-5050/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-5050/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-5050/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-5050/"
+    }
+  ],
+  "/products/cf-167/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-167/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-167/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-167/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-167/"
+    }
+  ],
+  "/products/cf-200/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-200/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-200/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-200/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-200/"
+    }
+  ],
+  "/products/cf-006/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-006/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-006/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-006/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-006/"
+    }
+  ],
+  "/products/cf-005/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-005/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-005/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-005/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-005/"
+    }
+  ],
+  "/products/cf-3038/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-3038/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-3038/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-3038/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-3038/"
+    }
+  ],
+  "/products/cf-128b/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-128b/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-128b/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-128b/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-128b/"
+    }
+  ],
+  "/products/cf-060b/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-060b/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-060b/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-060b/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-060b/"
+    }
+  ],
+  "/products/cf-060/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-060/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-060/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-060/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-060/"
+    }
+  ],
+  "/products/cf-3038b/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-3038b/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-3038b/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-3038b/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-3038b/"
+    }
+  ],
+  "/products/cf-3545/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-3545/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-3545/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-3545/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-3545/"
+    }
+  ],
+  "/cn/products/cf-128/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-128/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-128/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-128/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-128/"
+    }
+  ],
+  "/cn/products/cf-072/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-072/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-072/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-072/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-072/"
+    }
+  ],
+  "/cn/products/cf-2735/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-2735/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-2735/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-2735/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-2735/"
+    }
+  ],
+  "/cn/products/cf-5050/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-5050/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-5050/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-5050/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-5050/"
+    }
+  ],
+  "/cn/products/cf-167/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-167/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-167/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-167/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-167/"
+    }
+  ],
+  "/cn/products/cf-200/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-200/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-200/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-200/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-200/"
+    }
+  ],
+  "/cn/products/cf-006/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-006/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-006/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-006/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-006/"
+    }
+  ],
+  "/cn/products/cf-005/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-005/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-005/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-005/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-005/"
+    }
+  ],
+  "/cn/products/cf-3038/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-3038/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-3038/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-3038/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-3038/"
+    }
+  ],
+  "/cn/products/cf-128b/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-128b/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-128b/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-128b/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-128b/"
+    }
+  ],
+  "/cn/products/cf-060b/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-060b/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-060b/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-060b/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-060b/"
+    }
+  ],
+  "/cn/products/cf-060/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-060/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-060/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-060/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-060/"
+    }
+  ],
+  "/cn/products/cf-3038b/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-3038b/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-3038b/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-3038b/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-3038b/"
+    }
+  ],
+  "/cn/products/cf-3545/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-3545/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-3545/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-3545/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-3545/"
+    }
+  ],
+  "/es/products/cf-128/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-128/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-128/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-128/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-128/"
+    }
+  ],
+  "/ar/products/cf-128/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-128/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-128/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-128/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-128/"
+    }
+  ],
+  "/es/products/cf-072/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-072/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-072/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-072/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-072/"
+    }
+  ],
+  "/ar/products/cf-072/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-072/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-072/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-072/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-072/"
+    }
+  ],
+  "/es/products/cf-2735/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-2735/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-2735/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-2735/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-2735/"
+    }
+  ],
+  "/ar/products/cf-2735/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-2735/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-2735/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-2735/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-2735/"
+    }
+  ],
+  "/es/products/cf-5050/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-5050/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-5050/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-5050/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-5050/"
+    }
+  ],
+  "/ar/products/cf-5050/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-5050/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-5050/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-5050/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-5050/"
+    }
+  ],
+  "/es/products/cf-167/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-167/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-167/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-167/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-167/"
+    }
+  ],
+  "/ar/products/cf-167/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-167/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-167/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-167/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-167/"
+    }
+  ],
+  "/es/products/cf-200/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-200/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-200/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-200/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-200/"
+    }
+  ],
+  "/ar/products/cf-200/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-200/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-200/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-200/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-200/"
+    }
+  ],
+  "/es/products/cf-006/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-006/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-006/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-006/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-006/"
+    }
+  ],
+  "/ar/products/cf-006/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-006/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-006/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-006/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-006/"
+    }
+  ],
+  "/es/products/cf-005/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-005/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-005/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-005/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-005/"
+    }
+  ],
+  "/ar/products/cf-005/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-005/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-005/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-005/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-005/"
+    }
+  ],
+  "/es/products/cf-3038/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-3038/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-3038/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-3038/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-3038/"
+    }
+  ],
+  "/ar/products/cf-3038/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-3038/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-3038/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-3038/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-3038/"
+    }
+  ],
+  "/es/products/cf-128b/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-128b/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-128b/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-128b/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-128b/"
+    }
+  ],
+  "/ar/products/cf-128b/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-128b/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-128b/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-128b/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-128b/"
+    }
+  ],
+  "/es/products/cf-060b/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-060b/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-060b/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-060b/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-060b/"
+    }
+  ],
+  "/ar/products/cf-060b/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-060b/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-060b/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-060b/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-060b/"
+    }
+  ],
+  "/es/products/cf-060/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-060/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-060/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-060/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-060/"
+    }
+  ],
+  "/ar/products/cf-060/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-060/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-060/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-060/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-060/"
+    }
+  ],
+  "/es/products/cf-3038b/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-3038b/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-3038b/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-3038b/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-3038b/"
+    }
+  ],
+  "/ar/products/cf-3038b/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-3038b/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-3038b/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-3038b/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-3038b/"
+    }
+  ],
+  "/es/products/cf-3545/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-3545/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-3545/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-3545/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-3545/"
+    }
+  ],
+  "/ar/products/cf-3545/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/products/cf-3545/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/products/cf-3545/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/products/cf-3545/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/products/cf-3545/"
+    }
   ]
 }

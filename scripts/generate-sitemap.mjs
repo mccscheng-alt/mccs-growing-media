@@ -5,6 +5,8 @@ import path from 'node:path';
 const ROOT = process.cwd();
 const SITE_ORIGIN = 'https://www.mccsgrowingmedia.com';
 const OUTPUT = path.join(ROOT, 'sitemap.xml');
+const modelImages = new Map(JSON.parse(await fs.readFile(path.join(ROOT, 'data/products.json'), 'utf8'))
+  .flatMap(product => ['', '/cn', '/es', '/ar'].map(prefix => [prefix + '/products/' + product.slug + '/', product.image])));
 const SKIP_DIRS = new Set([
   '.git',
   '.github',
@@ -87,9 +89,11 @@ function sortPages(a, b) {
 const pages = (await findBuyerPages(ROOT)).sort(sortPages);
 const rows = pages.map(({ relativePath, urlPath }) => {
   const loc = xmlEscape(`${SITE_ORIGIN}${urlPath}`);
-  return `  <url><loc>${loc}</loc><lastmod>${lastModified(relativePath)}</lastmod></url>`;
+  const image = modelImages.get(urlPath);
+  const imageTag = image ? `<image:image><image:loc>${xmlEscape(SITE_ORIGIN + '/' + image)}</image:loc></image:image>` : '';
+  return `  <url><loc>${loc}</loc><lastmod>${lastModified(relativePath)}</lastmod>${imageTag}</url>`;
 });
-const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows.join('\n')}\n</urlset>\n`;
+const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${rows.join('\n')}\n</urlset>\n`;
 
 await fs.writeFile(OUTPUT, xml, 'utf8');
 console.log(`Generated sitemap.xml with ${pages.length} indexable buyer pages.`);

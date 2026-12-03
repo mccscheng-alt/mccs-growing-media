@@ -74,7 +74,7 @@ const confirmedFactoryModels = {
     size: "Top Ø 3.0 cm / Bottom Ø 1.4 cm / Height 3.8 cm",
     trayFit: "128-cell propagation tray",
     bestFor: "Tissue-culture acclimatization and compact nursery propagation",
-    description: "A split tissue-culture plug for placing young plants around the root zone before setting the complete unit into a 128-cell tray.",
+    description: "A propagation plug positioned for tissue-culture acclimatization and transplanting. Confirm opening, split and tray handling with samples.",
     applicationTags: ["Tissue Culture", "Seedling"],
   },
   "CF-128B": {
@@ -83,7 +83,7 @@ const confirmedFactoryModels = {
     size: "Top Ø 3.0 cm / Bottom Ø 1.4 cm / Height 3.8 cm",
     trayFit: "128-cell cuttings propagation tray",
     bestFor: "High-density cuttings propagation in 128-cell trays",
-    description: "A split 128-cell plug positioned for cuttings propagation; confirm root placement and tray handling in a buyer-side trial.",
+    description: "A 128-cell plug positioned for cuttings propagation. Confirm opening, split and tray handling with samples.",
     applicationTags: ["Cuttings"],
   },
   "CF-167": {
@@ -225,8 +225,8 @@ if (!products.some((product) => product.model === "CF-128B")) {
     size: "Top Ø 3.0 cm / Bottom Ø 1.4 cm / Height 3.8 cm",
     trayFit: "128-cell cuttings propagation tray",
     bestFor: "High-density cuttings propagation in 128-cell trays",
-    description: "A split 128-cell plug positioned for cuttings propagation; confirm root placement and tray handling in a buyer-side trial.",
-    desc: "A split 128-cell plug positioned for cuttings propagation; confirm root placement and tray handling in a buyer-side trial.",
+    description: "A 128-cell plug positioned for cuttings propagation. Confirm opening, split and tray handling with samples.",
+    desc: "A 128-cell plug positioned for cuttings propagation. Confirm opening, split and tray handling with samples.",
     applicationTags: ["Cuttings"],
     image: "assets/products/CF-128B-factory.webp",
     imageAlt: "CF-128B factory product image",
@@ -302,8 +302,8 @@ function migrateBuyerCopy(directory) {
       .replaceAll("ZY models", "CF models")
       .replaceAll("ZY model", "CF model")
       .replace(/\b(?:15|29|32) (molded coconut coir and peat substrate )?models\b/gi, (match, middle = "") => `${products.length} ${middle}models`)
-      .replace(/\b(?:15|29|32) modelos\b/gi, `${products.length} modelos`)
-      .replace(/(?:15|29|32) نموذجاً/g, `${products.length} نموذجاً`)
+      .replace(/\b(?:15|28|29|32) modelos\b/gi, `${products.length} modelos`)
+      .replace(/(?:15|28|29|32) نموذجاً/g, `${products.length} نموذجاً`)
       .replace(/(?:15|29|32) 个/g, `${products.length} 个`)
       .replace(/Browse \d+ molded coconut coir and peat substrate models/, `Browse ${products.length} molded coconut coir and peat substrate models`);
     fs.writeFileSync(target, text, "utf8");
