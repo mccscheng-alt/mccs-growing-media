@@ -23,6 +23,8 @@
         }
         const inquiry = card.querySelector('a.btn-primary');
         if (inquiry) inquiry.href = prefix + '/contact/#model=' + encodeURIComponent(model);
+        const image = card.querySelector('img');
+        if (image && heading) image.alt = model + ' ' + heading.textContent;
         if (copy) {
           const description = card.querySelector('.matrix-body > p');
           if (description) description.textContent = copy.models[model][1];
@@ -39,6 +41,15 @@
     const form = document.getElementById('quoteForm');
     const model = new URLSearchParams(location.search || location.hash.slice(1)).get('model');
     if (!form || !allowed.has(model)) return;
+    document.querySelectorAll('.language-switcher a[lang], .language-switcher select option').forEach(option => {
+      const value = option.tagName === 'A' ? option.getAttribute('href') : option.value;
+      const destination = new URL(value, location.origin);
+      if (destination.origin !== location.origin || !/\/contact\/$/.test(destination.pathname)) return;
+      destination.hash = 'model=' + encodeURIComponent(model);
+      const route = destination.pathname + destination.search + destination.hash;
+      if (option.tagName === 'A') option.setAttribute('href', route);
+      else option.value = route;
+    });
     const field = document.createElement('input');
     field.type = 'hidden'; field.name = 'requested_model'; field.value = model;
     form.appendChild(field);
