@@ -524,7 +524,7 @@
     "size": "Top Ø 3.0 cm / Bottom Ø 1.4 cm / Height 3.8 cm",
     "trayFit": "128-cell propagation tray",
     "bestFor": "Tissue-culture acclimatization and compact nursery propagation",
-    "desc": "A split tissue-culture plug for placing young plants around the root zone before setting the complete unit into a 128-cell tray.",
+    "desc": "A propagation plug positioned for tissue-culture acclimatization and transplanting. Confirm opening, split and tray handling with samples.",
     "slug": "cf-128",
     "name": "CF-128 Tissue Culture Propagation Plug 3.8 cm",
     "image": "assets/products/CF-128-factory.webp",
@@ -547,7 +547,7 @@
       "assets/factory-packaging.webp"
     ],
     "status": "Best Seller",
-    "description": "A split tissue-culture plug for placing young plants around the root zone before setting the complete unit into a 128-cell tray.",
+    "description": "A propagation plug positioned for tissue-culture acclimatization and transplanting. Confirm opening, split and tray handling with samples.",
     "features": [],
     "cartonNote": "Reference only. Final carton quantity may change by outer-carton size, retail packaging, private-label inserts and shipping method.",
     "factorySpecificationStatus": "Dimensions and application cross-checked against the factory website.",
@@ -562,7 +562,7 @@
     "size": "Top Ø 3.0 cm / Bottom Ø 1.4 cm / Height 3.8 cm",
     "trayFit": "128-cell cuttings propagation tray",
     "bestFor": "High-density cuttings propagation in 128-cell trays",
-    "desc": "A split 128-cell plug positioned for cuttings propagation; confirm root placement and tray handling in a buyer-side trial.",
+    "desc": "A 128-cell plug positioned for cuttings propagation. Confirm opening, split and tray handling with samples.",
     "slug": "cf-128b",
     "name": "CF-128B 128-Cell Cuttings Propagation Plug",
     "image": "assets/products/CF-128B-factory.webp",
@@ -584,7 +584,7 @@
       "assets/sample-shipping-hero.webp"
     ],
     "status": "New",
-    "description": "A split 128-cell plug positioned for cuttings propagation; confirm root placement and tray handling in a buyer-side trial.",
+    "description": "A 128-cell plug positioned for cuttings propagation. Confirm opening, split and tray handling with samples.",
     "features": [],
     "cartonNote": "Reference only. Final carton quantity may change by outer-carton size, retail packaging, private-label inserts and shipping method.",
     "factorySpecificationStatus": "Dimensions and application cross-checked against the factory website.",
@@ -817,6 +817,35 @@
     "factorySpecificationStatus": "Listed in the approved product catalog; confirm the current production drawing during sampling.",
     "imageAlt": "CF-903 molded substrate product image",
     "imageType": "Product catalog image"
+  },
+  {
+    "model": "CF-2735",
+    "name_en": "Tissue Culture Propagation Plug 3.5 cm",
+    "name": "CF-2735 Tissue Culture Propagation Plug 3.5 cm",
+    "category": "Tissue Culture Plug",
+    "slug": "cf-2735",
+    "size": "Top Ø 2.7 cm / Bottom Ø 2.3 cm / Height 3.5 cm",
+    "trayFit": "180-cell tray reference; confirm cavity dimensions and handling with samples",
+    "bestFor": "Tissue-culture young-plant acclimatization and transplanting",
+    "desc": "A molded propagation plug for tissue-culture young plants, with a 180-cell tray reference. Confirm opening details and tray compatibility with samples.",
+    "description": "A molded propagation plug for tissue-culture young plants, with a 180-cell tray reference. Confirm opening details and tray compatibility with samples.",
+    "image": "assets/products/CF-2735-factory.webp",
+    "imageAlt": "CF-2735 factory product image",
+    "imageType": "Factory product image",
+    "gallery": [
+      "assets/products/CF-2735-factory.webp"
+    ],
+    "applicationTags": [
+      "Tissue Culture",
+      "Seedling"
+    ],
+    "material": "Molded coconut coir and peat substrate; confirm formulation for the project.",
+    "packaging": "Confirm packaging format during sample and quotation review.",
+    "moq": "Confirm by packaging format and shipping method.",
+    "cartonQty": "Confirm after carton size and packaging format are approved.",
+    "cartonNote": "Final carton quantity is subject to the approved packing plan.",
+    "certifications": [],
+    "factorySpecificationStatus": "Listed in the approved product catalog; confirm the current production drawing during sampling."
   },
   {
     "model": "CF-3038",
