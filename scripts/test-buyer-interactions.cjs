@@ -51,25 +51,24 @@ for (const [lang, prefix] of [['en', ''], ['zh-CN', '/cn'], ['es', '/es'], ['ar'
   h.click(prefix + '/contact/#model=CF-128', 'footer');
   assert.equal(h.events[2][1], 'contact_cta_click');
   h.click('https://wa.me/861234567890?text=Private%20buyer%20message', 'floating');
-  assert.equal(h.events[3][1], 'whatsapp_click');
-  assert.equal(h.events[3][2].link_location, 'floating');
+  assert.equal(h.events.length, 3, 'Keep WhatsApp on its existing GA4-derived event path.');
   assert.ok(!JSON.stringify(h.events).match(/861234567890|Private|utm_source|#note/));
   assert.ok(h.events.every(event => event[1] !== 'generate_lead'));
 }
 
 const h = harness();
 h.click('https://api.whatsapp.com/send?phone=123&text=Secret');
-assert.equal(h.events.length, 1);
+assert.equal(h.events.length, 0);
 for (const href of ['https://wa.me.evil.example/123', 'https://evil.example/products/cf-128/',
   'http://wa.me/123', '/products/', '/products/#cf-128', '/products/private-name/',
   'https://api.whatsapp.com/not-send']) h.click(href);
-assert.equal(h.events.length, 1, 'Ignore unrelated or lookalike destinations.');
+assert.equal(h.events.length, 0, 'Ignore unrelated or lookalike destinations.');
 h.click('/products/cf-128/', 'content', true);
-assert.equal(h.events.length, 1, 'Respect cancelled navigation.');
+assert.equal(h.events.length, 0, 'Respect cancelled navigation.');
 h.click('mailto:sales@example.com');
 h.click('tel:+12345');
 h.click('/docs/specs.pdf?email=private@example.com#secret');
-assert.deepEqual(h.events.slice(1).map(event => event[1]), ['email_click', 'phone_click', 'resource_download']);
+assert.deepEqual(h.events.map(event => event[1]), ['email_click', 'phone_click', 'resource_download']);
 assert.equal(h.events.at(-1)[2].link_url, origin + '/docs/specs.pdf');
 const blocked = harness('en', true);
 assert.doesNotThrow(() => blocked.click('https://wa.me/123'));

@@ -120,3 +120,4 @@ for (const tracking of ['absent', 'throws']) {
 assert.deepEqual(plan.events.filter((event) => event.key_event).map((event) => event.name), ['generate_lead']);
 assert.equal(plan.default_lead_value, null, 'Do not invent monetary values for inquiries.');
 console.log(`Analytics checks passed: ${trackedPages} tagged HTML pages, generator IDs, four languages, safe click payloads and no duplicate WhatsApp/page views.`);
+require('./test-buyer-interactions.cjs');
