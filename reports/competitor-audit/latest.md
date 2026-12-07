@@ -1,0 +1,394 @@
+# Competitor Audit - 2026-12-07
+
+Audited 5 valid competitor pages and 161 MCCS public pages.
+
+## Competitor Patterns
+
+- Average CTA count: 6.8
+- FAQ coverage: 0%
+- Trust signals: certified, quality, organic, sustainable, iso, global
+- Product/category signals: Jiffy Growblocks; Jiffy Pellets; Jiffy Substrates; Growing with confidence: LOG and Jiffy’s Peat-Free Growbags in Norway; Grodan Delta NG2.0 Block
+
+## High Priority: English Main-Site Conversion and SEO
+
+- No high-priority English main-site gaps detected.
+
+## Medium Priority: Product Pages, Insights and Internal Links
+
+- /cn/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/about/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/about/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/about/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/about/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/applications/automated-transplanter-grow-plugs/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/applications/automated-transplanter-grow-plugs/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/applications/automated-transplanter-grow-plugs/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/applications/automated-transplanter-grow-plugs/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/applications/hydroponic-lettuce-grow-plugs/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/applications/hydroponic-lettuce-grow-plugs/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/applications/hydroponic-lettuce-grow-plugs/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/applications/hydroponic-lettuce-grow-plugs/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/contact/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/contact/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/contact/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/contact/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/global-partners/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/global-partners/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/global-partners/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/global-partners/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/insights/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/insights/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/insights/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/insights/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/insights/cutting-propagation-root-observations/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/insights/cutting-propagation-root-observations/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/insights/cutting-propagation-root-observations/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/insights/cutting-propagation-root-observations/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/insights/hydroponic-grow-plug-guide/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/insights/hydroponic-grow-plug-guide/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/insights/hydroponic-grow-plug-guide/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/insights/hydroponic-grow-plug-guide/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/insights/propagation-plug-wetting-transplant-root-guide/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/insights/propagation-plug-wetting-transplant-root-guide/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/insights/propagation-plug-wetting-transplant-root-guide/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/insights/propagation-plug-wetting-transplant-root-guide/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/insights/strawberry-runner-propagation-plugs/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/insights/strawberry-runner-propagation-plugs/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/insights/strawberry-runner-propagation-plugs/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/insights/strawberry-runner-propagation-plugs/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/insights/substrate-plug-ec-ph-testing-protocol/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/insights/substrate-plug-ec-ph-testing-protocol/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/insights/substrate-plug-ec-ph-testing-protocol/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/insights/substrate-plug-ec-ph-testing-protocol/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/insights/yunnan-rooted-cuttings-molded-plugs/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/insights/yunnan-rooted-cuttings-molded-plugs/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/insights/yunnan-rooted-cuttings-molded-plugs/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/insights/yunnan-rooted-cuttings-molded-plugs/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/middle-east/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/middle-east/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/middle-east/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/middle-east/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/private-label/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/private-label/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/private-label/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/private-label/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/products/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/products/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/products/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/products/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/products/cf-005/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/products/cf-005/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/products/cf-005/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/products/cf-005/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/products/cf-006/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/products/cf-006/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/products/cf-006/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/products/cf-006/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/products/cf-060/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/products/cf-060/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/products/cf-060/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/products/cf-060/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/products/cf-060b/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/products/cf-060b/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/products/cf-060b/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/products/cf-060b/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/products/cf-072/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/products/cf-072/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/products/cf-072/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/products/cf-072/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/products/cf-128/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/products/cf-128/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/products/cf-128/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/products/cf-128/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/products/cf-128b/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/products/cf-128b/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/products/cf-128b/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/products/cf-128b/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/products/cf-167/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/products/cf-167/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/products/cf-167/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/products/cf-167/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/products/cf-200/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/products/cf-200/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/products/cf-200/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/products/cf-200/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/products/cf-2735/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/products/cf-2735/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/products/cf-2735/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/products/cf-2735/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/products/cf-3038/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/products/cf-3038/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/products/cf-3038/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/products/cf-3038/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/products/cf-3038b/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/products/cf-3038b/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/products/cf-3038b/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/products/cf-3038b/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/products/cf-3545/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/products/cf-3545/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/products/cf-3545/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/products/cf-3545/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/products/cf-5050/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/products/cf-5050/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/products/cf-5050/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/products/cf-5050/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/products/conical-plugs/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/products/conical-plugs/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/products/conical-plugs/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/products/conical-plugs/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/sample-shipping/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/sample-shipping/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/sample-shipping/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/sample-shipping/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/technical-evidence/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/technical-evidence/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/technical-evidence/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/technical-evidence/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /cn/use-guide/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /cn/use-guide/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /cn/use-guide/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /cn/use-guide/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /guides/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /guides/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /guides/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /insights/grow-plug-tray-fit-automation-protocol/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /insights/how-to-choose-substrate-plug/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /insights/how-to-choose-substrate-plug/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /insights/how-to-evaluate-tray-fit/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /insights/strawberry-runner-propagation-plugs/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /privacy.html - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /privacy.html - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /products/cf-005/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /products/cf-006/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /products/cf-060/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /products/cf-060b/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /products/cf-060b/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /products/cf-072/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /products/cf-128/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /products/cf-128b/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /products/cf-128b/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /products/cf-167/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /products/cf-167/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /products/cf-200/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /products/cf-200/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /products/cf-2735/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /products/cf-3038/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /products/cf-3038/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /products/cf-3038b/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /products/cf-3038b/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /products/cf-3545/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /products/cf-3545/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /products/cf-5050/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /products/cf-5050/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /terms.html - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /terms.html - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+
+## Low Priority: Multilingual Page Fine-Tuning
+
+- /ar/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/about/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/about/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/contact/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/contact/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/global-partners/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/global-partners/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/global-partners/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/insights/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/insights/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/insights/cutting-propagation-root-observations/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/insights/cutting-propagation-root-observations/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/insights/cutting-propagation-root-observations/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/insights/how-to-choose-substrate-plugs/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/insights/how-to-choose-substrate-plugs/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/insights/how-to-evaluate-tray-fit/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/insights/how-to-evaluate-tray-fit/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/insights/hydroponic-grow-plug-guide/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/insights/hydroponic-grow-plug-guide/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/insights/hydroponic-grow-plug-guide/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/insights/mccs-vs-traditional-substrate/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/insights/mccs-vs-traditional-substrate/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/insights/middle-east-water-saving-substrate/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/insights/middle-east-water-saving-substrate/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/insights/private-label-seed-starter-checklist/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/insights/private-label-seed-starter-checklist/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/insights/propagation-plug-wetting-transplant-root-guide/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/insights/propagation-plug-wetting-transplant-root-guide/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/insights/rockwool-alternative-for-retail-kits/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/insights/rockwool-alternative-for-retail-kits/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/insights/sample-to-bulk-shipping-guide/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/insights/sample-to-bulk-shipping-guide/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/insights/strawberry-runner-propagation-plugs/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/insights/strawberry-runner-propagation-plugs/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /ar/insights/strawberry-runner-propagation-plugs/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/insights/yunnan-rooted-cuttings-molded-plugs/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/insights/yunnan-rooted-cuttings-molded-plugs/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/private-label/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/private-label/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/products/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/products/cf-005/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/products/cf-005/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/products/cf-005/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/products/cf-006/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/products/cf-006/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/products/cf-006/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/products/cf-060/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/products/cf-060/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/products/cf-060/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/products/cf-060b/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/products/cf-060b/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/products/cf-060b/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/products/cf-072/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/products/cf-072/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/products/cf-072/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/products/cf-128/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/products/cf-128/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/products/cf-128/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/products/cf-128b/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/products/cf-128b/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/products/cf-128b/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/products/cf-167/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/products/cf-167/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/products/cf-167/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/products/cf-200/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/products/cf-200/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/products/cf-200/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/products/cf-2735/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/products/cf-2735/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/products/cf-2735/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/products/cf-3038/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/products/cf-3038/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/products/cf-3038/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/products/cf-3038b/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/products/cf-3038b/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/products/cf-3038b/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/products/cf-3545/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/products/cf-3545/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/products/cf-3545/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/products/cf-5050/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/products/cf-5050/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/products/cf-5050/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/products/conical-plugs/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/products/conical-plugs/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/products/conical-plugs/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/sample-shipping/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/sample-shipping/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/sample-shipping/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /ar/technical-evidence/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /ar/technical-evidence/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /ar/technical-evidence/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /es/contact/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/global-partners/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /es/insights/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/insights/cutting-propagation-root-observations/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/insights/how-to-choose-substrate-plugs/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /es/insights/hydroponic-grow-plug-guide/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /es/insights/mccs-vs-traditional-substrate/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /es/insights/middle-east-water-saving-substrate/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /es/insights/rockwool-alternative-for-retail-kits/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /es/insights/sample-to-bulk-shipping-guide/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /es/insights/strawberry-runner-propagation-plugs/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /es/insights/strawberry-runner-propagation-plugs/ - SEO title: Review title length and make the primary buyer keyword clearer.
+- /es/insights/strawberry-runner-propagation-plugs/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/insights/yunnan-rooted-cuttings-molded-plugs/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/products/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /es/products/cf-005/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /es/products/cf-005/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /es/products/cf-005/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/products/cf-006/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /es/products/cf-006/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /es/products/cf-006/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/products/cf-060/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /es/products/cf-060/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /es/products/cf-060/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/products/cf-060b/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /es/products/cf-060b/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/products/cf-072/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /es/products/cf-072/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/products/cf-128/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /es/products/cf-128/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/products/cf-128b/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /es/products/cf-128b/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /es/products/cf-128b/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/products/cf-167/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /es/products/cf-167/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /es/products/cf-167/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/products/cf-200/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /es/products/cf-200/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /es/products/cf-200/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/products/cf-2735/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /es/products/cf-2735/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/products/cf-3038/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /es/products/cf-3038/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /es/products/cf-3038/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/products/cf-3038b/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /es/products/cf-3038b/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /es/products/cf-3038b/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/products/cf-3545/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /es/products/cf-3545/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /es/products/cf-3545/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/products/cf-5050/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /es/products/cf-5050/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/products/conical-plugs/ - CTA: Add a clear sample, quote or contact CTA near buyer decision sections.
+- /es/products/conical-plugs/ - Meta description: Use a 120-165 character buyer-focused description with material, application and inquiry intent.
+- /es/products/conical-plugs/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/sample-shipping/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+- /es/technical-evidence/ - Trust: Strengthen proof points such as factory-direct supply, testing documents, production capability or export support.
+
+## Ignore: Admin and Invalid Competitor URLs
+
+- https://jiffygroup.com/products/jiffy-7/: Returned 404 in first audit.
+- https://www.riococo.com: Fetch failed in first audit; keep listed for manual replacement before re-enabling.
+- https://www.canna.com/coco: No useful page content was captured in first audit.
+- https://www.legrogroup.com/products/: HTTP 404
+- /admin.html: Internal product data manager page; not a public SEO landing page.
+
+## Competitor Page Details
+
+### Jiffy Group: https://jiffygroup.com/products/
+- Title: Jiffy Professional Growing Solutions | Jiffy Products
+- Meta description: Improve your yields with these sustainable Jiffy solutions.
+- H1: Missing
+- CTAs: Learn about CEA | Contact | Contact form | Learn about CEA | Contact | Contact form | Coffee production: experience, learning and case study | Downloads
+- FAQs: None detected
+- Images: 17 total, 5 with alt text
+
+### Grodan: https://www.grodan.com/
+- Title: Grodan
+- Meta description: Missing
+- H1: Welcome to Grodan ROCKWOOL is committed to transparency and to reporting accurate and reliable information. Every year we publish our Sustainability reports to communicate with our stakeholders.
+- CTAs: Learn more | Contact | Learn more | Download here | Learn more | Learn more | Learn more | Learn more
+- FAQs: None detected
+- Images: 153 total, 101 with alt text
+
+### Grodan: https://www.grodan.com/product-overview/
+- Title: Product overview
+- Meta description: Grodan offers a crop-specific range of substrates for propagation and growing. Grodan has adapted its range of substrates and developed a wide range of innovative substrates, on the basis of the cultivation characteristics.
+- H1: Product overview
+- CTAs: Contact | Learn more
+- FAQs: None detected
+- Images: 10 total, 0 with alt text
+
+### CANNA: https://www.canna.com/
+- Title: CANNA - The solution for growth and bloom
+- Meta description: CANNA provides you with the complete product range for growing your own plants, best yields and great flowering
+- H1: Welcome to CANNA
+- CTAs: None detected
+- FAQs: None detected
+- Images: 0 total, 0 with alt text
+
+### Legro: https://www.legrogroup.com/
+- Title: Legro - Down to earth
+- Meta description: Wij stellen substraten samen voor de succesvolle teelt van champignons, zachtfruit, (glas)groenten, bomen en planten. Het is onze bijdrage aan de vergroening van de wereld en de voedselvoorziening van morgen.
+- H1: Legro. Down to earth since 1924 | Dit laten we groeien | Ons familierapport | Dit is werken bij Legro
+- CTAs: Contact | Contact | Contact met Legro
+- FAQs: None detected
+- Images: 20 total, 20 with alt text
+
+### Legro: https://www.legrogroup.com/products/
+- Ignored: HTTP 404
+
