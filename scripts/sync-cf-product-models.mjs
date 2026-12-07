@@ -251,7 +251,7 @@ for (const product of products) {
     product.name = `${product.model} ${product.name_en}`;
     product.desc = product.description;
     product.factorySpecificationStatus = "Dimensions and application cross-checked against the factory website.";
-    product.sourceVerifiedAt = verifiedAt;
+    product.sourceVerifiedAt = confirmed.sourceVerifiedAt || verifiedAt;
   } else {
     product.factorySpecificationStatus = "Listed in the approved product catalog; confirm the current production drawing during sampling.";
     delete product.sourceVerifiedAt;

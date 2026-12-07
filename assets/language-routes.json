@@ -2739,5 +2739,93 @@
       "label": "AR",
       "href": "/ar/products/cf-3545/"
     }
+  ],
+  "/insights/phalaenopsis-propagation-plugs/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/insights/phalaenopsis-propagation-plugs/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/insights/phalaenopsis-propagation-plugs/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/insights/phalaenopsis-propagation-plugs/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/insights/phalaenopsis-propagation-plugs/"
+    }
+  ],
+  "/cn/insights/phalaenopsis-propagation-plugs/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/insights/phalaenopsis-propagation-plugs/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/insights/phalaenopsis-propagation-plugs/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/insights/phalaenopsis-propagation-plugs/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/insights/phalaenopsis-propagation-plugs/"
+    }
+  ],
+  "/es/insights/phalaenopsis-propagation-plugs/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/insights/phalaenopsis-propagation-plugs/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/insights/phalaenopsis-propagation-plugs/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/insights/phalaenopsis-propagation-plugs/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/insights/phalaenopsis-propagation-plugs/"
+    }
+  ],
+  "/ar/insights/phalaenopsis-propagation-plugs/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/insights/phalaenopsis-propagation-plugs/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/insights/phalaenopsis-propagation-plugs/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/insights/phalaenopsis-propagation-plugs/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/insights/phalaenopsis-propagation-plugs/"
+    }
   ]
 }
