@@ -42,18 +42,20 @@ const confirmedFactoryModels = {
     applicationTags: ["Cuttings"],
   },
   "CF-060": {
+    sourceVerifiedAt: "2026-12-08",
     name_en: "Orchid Propagation Plug 4.8 cm",
     category: "Orchid Plug",
-    size: "Top Ø 4.8 cm / Bottom Ø 3.4 cm / Height 4.6 cm",
+    size: "Wet: Top Ø 4.8 cm / Bottom Ø 3.4 cm / Height 4.6 cm",
     trayFit: "60-cell orchid propagation tray",
     bestFor: "Professional Phalaenopsis propagation and tray-based nursery handling",
     description: "An orchid propagation plug sized for 60-cell trays and root-zone workflows that prioritize aeration, moisture balance and structural stability.",
     applicationTags: ["Orchid"],
   },
   "CF-060B": {
-    name_en: "Orchid Propagation Plug 5.2 cm",
+    sourceVerifiedAt: "2026-12-08",
+    name_en: "Orchid Propagation Plug 4.9 cm",
     category: "Orchid Plug",
-    size: "Top Ø 5.2 cm / Bottom Ø 3.8 cm / Height 4.8 cm",
+    size: "Wet: Top Ø 4.9 cm / Bottom Ø 3.8 cm / Height 4.9 cm",
     trayFit: "60-cell orchid propagation tray",
     bestFor: "Professional Phalaenopsis propagation requiring a larger plug volume",
     description: "A larger 60-cell orchid propagation plug for Phalaenopsis nursery programs that require additional plug volume.",
@@ -186,7 +188,7 @@ for (const product of products) {
     product.name = `${product.model} ${product.name_en}`;
     product.desc = product.description;
     product.factorySpecificationStatus = "Dimensions and application cross-checked against the factory website.";
-    product.sourceVerifiedAt = verifiedAt;
+    product.sourceVerifiedAt = confirmed.sourceVerifiedAt || verifiedAt;
   } else {
     product.factorySpecificationStatus = "Listed in the approved product catalog; confirm the current production drawing during sampling.";
   }
@@ -203,9 +205,9 @@ if (!products.some((product) => product.model === "CF-060B")) {
   products.push(cloneProduct("CF-060", {
     model: "CF-060B",
     slug: "cf-060b",
-    name_en: "Orchid Propagation Plug 5.2 cm",
-    name: "CF-060B Orchid Propagation Plug 5.2 cm",
-    size: "Top Ø 5.2 cm / Bottom Ø 3.8 cm / Height 4.8 cm",
+    name_en: "Orchid Propagation Plug 4.9 cm",
+    name: "CF-060B Orchid Propagation Plug 4.9 cm",
+    size: "Wet: Top Ø 4.9 cm / Bottom Ø 3.8 cm / Height 4.9 cm",
     description: "A larger 60-cell orchid propagation plug for Phalaenopsis nursery programs that require additional plug volume.",
     desc: "A larger 60-cell orchid propagation plug for Phalaenopsis nursery programs that require additional plug volume.",
     image: "assets/products/CF-060B-factory.webp",
