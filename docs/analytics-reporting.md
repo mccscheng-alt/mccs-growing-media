@@ -16,6 +16,8 @@ there by this release.
 | Step | Event or report | Interpretation |
 | --- | --- | --- |
 | Acquisition | Session source / medium, landing page, country, device | Where measured visits originate |
+| Model navigation | `model_detail_click` | Click toward a CF detail page, not proof of page load or model preference |
+| Sample logistics | `sample_shipping_click` | Click toward sample and shipping information, not a sample request |
 | Contact-page navigation | `contact_cta_click` | Click toward contact, not a submitted inquiry |
 | Form interaction | Enhanced `form_start` and `form_submit` | Interaction and submit attempt, not endpoint acceptance |
 | Accepted inquiry | `generate_lead` | A successful form-endpoint response, not lead qualification or an order |
@@ -36,6 +38,8 @@ or manual `page_view`; the existing GA4 derived rule remains the WhatsApp source
 - `site_language`: page language, normalized to `en`, `es`, `ar` or `zh-cn` for
   the existing locales. This is not the visitor's browser language.
 - `link_location`: `header`, `footer`, `content` or `floating`.
+- `product_model`: CF model code from an on-site detail-link path, sent only by
+  `model_detail_click`. No link label, query string or fragment is included.
 - `content_group`: bounded page-section name, attached to the custom buyer
   interaction events. It is not added retroactively to automatic page views.
 - Form events retain `form_id`, `form_language` and `lead_type`; the old fallback
@@ -49,7 +53,9 @@ or manual `page_view`; the existing GA4 derived rule remains the WhatsApp source
   an accepted inquiry as a submission failure.
 
 Create event-scoped custom dimensions `Site language` (`site_language`) and
-`Link location` (`link_location`) once per property. Do not duplicate the built-in
+`Link location` (`link_location`) once per property. To break down model clicks,
+also register `Product model` (`product_model`); this repository plan does not
+create or confirm the property-side dimension. Do not duplicate the built-in
 Content group dimension. The dimensions only become useful after deployed code
 sends parameters; standard reporting may require 24-48 hours after collection.
 

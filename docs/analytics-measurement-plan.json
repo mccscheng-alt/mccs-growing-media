@@ -5,6 +5,8 @@
   "events": [
     {"name": "generate_lead", "source": "successful_form_response", "key_event": true, "meaning": "Form endpoint accepted an inquiry; not a qualified lead or an order."},
     {"name": "contact_cta_click", "source": "site_code", "key_event": false, "meaning": "Visitor clicked an on-site contact-page link; not an inquiry."},
+    {"name": "model_detail_click", "source": "site_code", "key_event": false, "meaning": "Visitor clicked an on-site CF model detail link; not proof of page load, model preference or an inquiry."},
+    {"name": "sample_shipping_click", "source": "site_code", "key_event": false, "meaning": "Visitor clicked an on-site Sample and Shipping link; not a sample request or an inquiry."},
     {"name": "email_click", "source": "site_code", "key_event": false, "meaning": "Visitor clicked a mailto link; email delivery is not confirmed."},
     {"name": "phone_click", "source": "site_code", "key_event": false, "meaning": "Visitor clicked a tel link; a call is not confirmed."},
     {"name": "whatsapp_click", "source": "ga4_derived_event", "key_event": false, "conditions": {"event_name": "click", "link_domain": "wa.me"}, "meaning": "Visitor clicked WhatsApp; a message or reply is not confirmed."},
@@ -13,7 +15,8 @@
   ],
   "event_scoped_custom_dimensions": [
     {"name": "Site language", "parameter": "site_language"},
-    {"name": "Link location", "parameter": "link_location"}
+    {"name": "Link location", "parameter": "link_location"},
+    {"name": "Product model", "parameter": "product_model"}
   ],
   "do_not_add_together": [
     ["click", "whatsapp_click"],
