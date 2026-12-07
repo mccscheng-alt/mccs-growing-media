@@ -210,7 +210,23 @@
       }
       var target;
       try{ target = new URL(link.href, window.location.origin); }catch(e){ return; }
+      if(target.protocol === 'https:' && (target.hostname === 'wa.me' ||
+          (target.hostname === 'api.whatsapp.com' && target.pathname === '/send'))){
+        // Do not send the recipient number or prefilled message to Analytics.
+        trackBuyerInteraction('whatsapp_click', {link_location: position});
+        return;
+      }
       if(target.origin !== window.location.origin) return;
+      var modelPath = target.pathname.match(/^\/(?:es\/|ar\/|cn\/)?products\/(cf-\d{2,4}b?)\/(?:index\.html)?$/i);
+      if(modelPath){
+        trackBuyerInteraction('model_detail_click', {
+          product_model: modelPath[1].toUpperCase(),
+          link_location: position
+        });
+      }
+      if(/^\/(?:es\/|ar\/|cn\/)?sample-shipping(?:\/(?:index\.html)?)?$/.test(target.pathname)){
+        trackBuyerInteraction('sample_shipping_click', {link_location: position});
+      }
       if(/^\/(?:es\/|ar\/|cn\/)?contact(?:\/(?:index\.html)?)?$/.test(target.pathname)){
         trackBuyerInteraction('contact_cta_click', {link_location: position});
       }
