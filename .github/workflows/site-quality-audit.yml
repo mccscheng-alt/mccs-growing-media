@@ -46,6 +46,8 @@ jobs:
         run: node scripts/test-form-protection.cjs
       - name: Test model pages and price privacy
         run: node scripts/test-model-pages.cjs
+      - name: Test campaign model selection in four languages
+        run: node scripts/test-model-navigation.cjs
       - name: Test orchid wet specifications and four-language guide
         run: node scripts/test-orchid-guide.mjs
       - name: Test analytics IDs and buyer interaction tracking

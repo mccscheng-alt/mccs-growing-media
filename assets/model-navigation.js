@@ -24,7 +24,16 @@
         const inquiry = card.querySelector('a.btn-primary');
         if (inquiry) inquiry.href = prefix + '/contact/#model=' + encodeURIComponent(model);
         const image = card.querySelector('img');
-        if (image && heading) image.alt = model + ' ' + heading.textContent;
+        if (image && heading) {
+          image.alt = model + ' ' + heading.textContent;
+          if (!image.closest('a')) {
+            const imageLink = document.createElement('a');
+            imageLink.href = prefix + '/products/' + card.id + '/';
+            imageLink.setAttribute('aria-label', model + ' ' + heading.textContent);
+            image.replaceWith(imageLink);
+            imageLink.appendChild(image);
+          }
+        }
         if (copy) {
           const description = card.querySelector('.matrix-body > p');
           if (description) description.textContent = copy.models[model][1];
@@ -39,7 +48,9 @@
       new MutationObserver(linkCards).observe(grid, {childList:true});
     }
     const form = document.getElementById('quoteForm');
-    const model = new URLSearchParams(location.search || location.hash.slice(1)).get('model');
+    const queryModel = new URLSearchParams(location.search).get('model');
+    const hashModel = new URLSearchParams(location.hash.slice(1)).get('model');
+    const model = allowed.has(queryModel) ? queryModel : hashModel;
     if (!form || !allowed.has(model)) return;
     document.querySelectorAll('.language-switcher a[lang], .language-switcher select option').forEach(option => {
       const value = option.tagName === 'A' ? option.getAttribute('href') : option.value;
@@ -55,7 +66,11 @@
     form.appendChild(field);
     const context = document.createElement('p');
     context.className = 'model-request-context';
-    context.textContent = (copy ? copy.requested : chinese ? '咨询型号：' : 'Requested model: ') + model;
+    context.textContent = copy ? copy.requested : chinese ? '咨询型号：' : 'Requested model: ';
+    const modelLink = document.createElement('a');
+    modelLink.href = prefix + '/products/' + model.toLowerCase() + '/';
+    modelLink.textContent = model;
+    context.appendChild(modelLink);
     form.prepend(context);
     const message = form.querySelector('[name="message"]');
     if (message && !message.value) message.value = copy ? copy.inquiry.replace('{model}',model) : chinese
