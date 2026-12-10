@@ -30,6 +30,7 @@ jobs:
           node scripts/normalize-site-content.mjs
           node scripts/sync-factory-demonstrations.mjs
           node scripts/sync-orchid-guide.mjs
+          node scripts/sync-carnation-guide.mjs
           node scripts/sync-consent-mode.mjs
           python scripts/optimize-image-markup.py
           untracked="$(git ls-files --others --exclude-standard)"
@@ -50,6 +51,8 @@ jobs:
         run: node scripts/test-model-navigation.cjs
       - name: Test orchid wet specifications and four-language guide
         run: node scripts/test-orchid-guide.mjs
+      - name: Test four-language carnation photo record
+        run: node scripts/test-carnation-guide.cjs
       - name: Test analytics IDs and buyer interaction tracking
         run: node scripts/test-analytics.cjs
       - name: Test root evidence generator regression

@@ -2827,5 +2827,93 @@
       "label": "AR",
       "href": "/ar/insights/phalaenopsis-propagation-plugs/"
     }
+  ],
+  "/insights/carnation-cutting-propagation-plugs/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/insights/carnation-cutting-propagation-plugs/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/insights/carnation-cutting-propagation-plugs/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/insights/carnation-cutting-propagation-plugs/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/insights/carnation-cutting-propagation-plugs/"
+    }
+  ],
+  "/cn/insights/carnation-cutting-propagation-plugs/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/insights/carnation-cutting-propagation-plugs/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/insights/carnation-cutting-propagation-plugs/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/insights/carnation-cutting-propagation-plugs/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/insights/carnation-cutting-propagation-plugs/"
+    }
+  ],
+  "/es/insights/carnation-cutting-propagation-plugs/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/insights/carnation-cutting-propagation-plugs/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/insights/carnation-cutting-propagation-plugs/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/insights/carnation-cutting-propagation-plugs/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/insights/carnation-cutting-propagation-plugs/"
+    }
+  ],
+  "/ar/insights/carnation-cutting-propagation-plugs/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/insights/carnation-cutting-propagation-plugs/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/insights/carnation-cutting-propagation-plugs/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/insights/carnation-cutting-propagation-plugs/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/insights/carnation-cutting-propagation-plugs/"
+    }
   ]
 }
