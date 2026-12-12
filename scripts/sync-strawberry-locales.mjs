@@ -40,8 +40,8 @@ for(const l of Object.values(locales)) {
  const indexFile=file(`${l.prefix}/insights/`);
  let index=fs.readFileSync(indexFile,'utf8');
  const card=`<!-- strawberry-record:start --><section class="section"><div class="container"><h2><a href="${route(l)}">${esc(l.title)}</a></h2><p>${esc(l.description)}</p><a href="${route(l)}"><img src="/assets/strawberry-runner/strawberry-2.webp" width="1411" height="1058" loading="lazy" decoding="async" alt="${esc(l.captions[1])}" style="display:block;width:100%;max-width:480px;height:auto"></a></div></section><!-- strawberry-record:end -->`;
- index=index.replace(/<!-- strawberry-record:start -->[\s\S]*?<!-- strawberry-record:end -->/,'');
- index=index.replace('</main>',card+'</main>');fs.writeFileSync(indexFile,index);
+ const existingCard=/<!-- strawberry-record:start -->[\s\S]*?<!-- strawberry-record:end -->/;
+ index=existingCard.test(index)?index.replace(existingCard,card):index.replace('</main>',card+'</main>');fs.writeFileSync(indexFile,index);
 }
 for(const l of all){
  const p=file(route(l));let source=fs.readFileSync(p,'utf8');

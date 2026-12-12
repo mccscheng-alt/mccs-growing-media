@@ -52,11 +52,19 @@
     const hashModel = new URLSearchParams(location.hash.slice(1)).get('model');
     const model = allowed.has(queryModel) ? queryModel : hashModel;
     if (!form || !allowed.has(model)) return;
+    const quotation = new URLSearchParams(location.hash.slice(1)).get('purpose') === 'quote';
+    const quoteMessages = {
+      en: 'Please quote {model}.\nOrder quantity:\nBulk or retail packaging:\nDestination:\nPreferred trade terms:\nCrop and tray:',
+      cn: '请提供 {model} 的报价。\n订购数量：\n散装或零售包装：\n目的地：\n预期贸易条款：\n作物与穴盘：',
+      es: 'Solicito una oferta de {model}.\nCantidad:\nEmbalaje a granel o minorista:\nDestino:\nCondiciones comerciales:\nCultivo y bandeja:',
+      ar: 'أطلب عرض سعر للطراز {model}.\nالكمية:\nالتعبئة بالجملة أو للتجزئة:\nالوجهة:\nالشروط التجارية المفضلة:\nالمحصول والصينية:'
+    };
     document.querySelectorAll('.language-switcher a[lang], .language-switcher select option').forEach(option => {
       const value = option.tagName === 'A' ? option.getAttribute('href') : option.value;
       const destination = new URL(value, location.origin);
       if (destination.origin !== location.origin || !/\/contact\/$/.test(destination.pathname)) return;
       destination.hash = 'model=' + encodeURIComponent(model);
+      if (quotation) destination.hash += '&purpose=quote';
       const route = destination.pathname + destination.search + destination.hash;
       if (option.tagName === 'A') option.setAttribute('href', route);
       else option.value = route;
@@ -64,6 +72,11 @@
     const field = document.createElement('input');
     field.type = 'hidden'; field.name = 'requested_model'; field.value = model;
     form.appendChild(field);
+    if (quotation) {
+      const purpose = document.createElement('input');
+      purpose.type = 'hidden'; purpose.name = 'request_type'; purpose.value = 'quotation';
+      form.appendChild(purpose);
+    }
     const context = document.createElement('p');
     context.className = 'model-request-context';
     context.textContent = copy ? copy.requested : chinese ? '咨询型号：' : 'Requested model: ';
@@ -73,7 +86,9 @@
     context.appendChild(modelLink);
     form.prepend(context);
     const message = form.querySelector('[name="message"]');
-    if (message && !message.value) message.value = copy ? copy.inquiry.replace('{model}',model) : chinese
+    if (message && !message.value) message.value = quotation
+      ? (quoteMessages[locale] || quoteMessages.en).replace('{model}',model)
+      : copy ? copy.inquiry.replace('{model}',model) : chinese
       ? '我想了解 ' + model + ' 的样品与适配。作物：\n穴盘或支撑件：\n目的地：\n预计数量：'
       : 'Please help me evaluate ' + model + '.\nCrop:\nTray or holder:\nDestination:\nExpected quantity:';
   }).catch(() => {});

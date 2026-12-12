@@ -17,10 +17,10 @@
       "photoAlts": ["Two nursery specimens held side by side, with roots and substrate bodies visible", "Handheld nursery specimens showing foliage in the factory comparison"],
       "photoScope": "Use the full frame to inspect root distribution and the shape of the media. The photographs are not a model-size reference, a rooting-rate measurement or a survival-rate record. Model selection still requires the approved catalog and an actual tray check.",
       "videoHeading": "Follow the process in four factory videos",
-      "videoIntro": "Original factory branding and English on-screen text are retained. The notes below explain how each recording fits a buyer trial. These edited demonstrations do not replace a batch test or a complete crop record.",
+      "videoIntro": "Original factory branding and English on-screen text are retained. The notes below explain how each recording fits a buyer trial. Use the edited demonstrations to plan the measurements in your batch and crop record.",
       "videos": [
-        ["Initial wetting", "Inspect how water reaches the plug. For a repeatable trial, record starting moisture, water temperature, application method and elapsed time using an unedited timer. A clip length is not a guaranteed absorption time."],
-        ["Airflow through a wet plug", "The vapor demonstration is a visual observation, not a measurement of air-filled porosity, gas flow or root-zone oxygen. Request the relevant laboratory method if those values are procurement criteria."],
+        ["Initial wetting", "Inspect how water reaches the plug. For a repeatable trial, record starting moisture, water temperature, application method and elapsed time using an unedited timer. Measure wetting time from the start of water application in your own trial."],
+        ["Airflow through a wet plug", "The vapor demonstration shows a visible airflow effect. For procurement values such as air-filled porosity, gas flow or root-zone oxygen, request a defined laboratory measurement."],
         ["Roots at the nursery stage", "Look at the sides and base as the plug is handled. In your own trial, record the cutting or seedling start date, cultivar, rooting count, moisture condition and any damage during removal from the tray."],
         ["Roots after transplanting", "The factory labels this view as two weeks after transplanting. Use it as a prompt to inspect the plug-to-potting-mix boundary; it is not a promised establishment period for another crop or nursery."]
       ],

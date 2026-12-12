@@ -5,9 +5,10 @@ const slug='insights/strawberry-runner-propagation-plugs/';
 const locales=[['','en'],['cn/','zh-CN'],['es/','es'],['ar/','ar']];
 const files=locales.map(([pre])=>pre+slug+'index.html');
 files.push('es/insights/index.html','ar/insights/index.html');
-const before=files.map(p=>fs.readFileSync(p,'utf8'));
+const normalized = p => fs.readFileSync(p,'utf8').replace(/\r\n/g,'\n');
+const before=files.map(normalized);
 execFileSync(process.execPath,['scripts/sync-strawberry-locales.mjs']);
-assert.deepEqual(files.map(p=>fs.readFileSync(p,'utf8')),before,'Generator must be idempotent');
+assert.deepEqual(files.map(normalized),before,'Generator must be idempotent');
 for(const [prefix,lang] of locales){
  const html=fs.readFileSync(prefix+slug+'index.html','utf8');
  assert.equal((html.match(/<h1\b/g)||[]).length,1);
