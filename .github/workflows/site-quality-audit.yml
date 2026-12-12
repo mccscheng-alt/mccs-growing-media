@@ -48,7 +48,7 @@ jobs:
       - name: Audit JSON-LD inventory
         run: node scripts/audit-json-ld.mjs --strict
       - name: Test form protection and lead tracking
-        run: node scripts/test-form-protection.cjs
+        run: node scripts/test-form-protection.cjs --require-turnstile
       - name: Test model pages and price privacy
         run: node scripts/test-model-pages.cjs
       - name: Test campaign model selection in four languages
