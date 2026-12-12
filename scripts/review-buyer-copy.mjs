@@ -3,6 +3,10 @@ import path from 'node:path';
 
 // Exact editorial substitutions also update the corresponding generator sources.
 const pairs = [
+  ['Opening details, formulation, tolerances and performance must be agreed for the current sample. No universal rooting-time or survival-rate guarantee is stated.','Agree opening details, formulation, tolerances and evaluation criteria for the current sample. Record rooting and establishment in your crop trial.'],
+  ['开口形式、配方、公差与表现以当前样品及约定为准，不承诺统一生根天数或成活率。','根据当前样品约定开口形式、配方、公差与评价标准，并在实际作物试用中记录生根和定植表现。'],
+  ['La abertura, la formulación, las tolerancias y el desempeño deben acordarse para la muestra actual. No se garantiza un plazo de enraizamiento ni una tasa de supervivencia universal.','Acuerde la abertura, la formulación, las tolerancias y los criterios de evaluación para la muestra actual. Registre el enraizamiento y el establecimiento en su ensayo de cultivo.'],
+  ['يجب الاتفاق على تفاصيل الفتحة والتركيبة وسماحات الأبعاد والأداء للعينة الحالية. لا يوجد ضمان عام لمدة التجذير أو معدل البقاء.','اتفق على تفاصيل الفتحة والتركيبة وسماحات الأبعاد ومعايير تقييم العينة الحالية. سجّل التجذير والاستقرار بعد النقل في تجربة محصولك.'],
   ['建议保留以下记录，让采购判断不只依靠一张好看的照片：','建议保留以下记录，便于苗圃、技术和采购团队共同评估：'],
   ['根系观察、操作时的基质完整性、移栽日期及后续定植表现；按当地条件确定标准，不承诺固定生根周期。','根系观察、操作时的基质完整性、移栽日期及后续定植表现；依据本地条件和实际根系状态评估移栽时间。'],
   ['CF-128B and CF-3038 are listed for cuttings propagation in the current MCCS catalog. These links are starting points for sample discussion, not identification of the plug in this photo. Opening, hydrated fit and handling must be confirmed with the actual sample and tray.','Compare CF-128B and CF-3038 as catalog starting points for a cuttings project. Check the opening, hydrated fit and handling with your sample and tray. The pictured plug model is unrecorded.'],
@@ -117,5 +121,5 @@ function walk(dir) {
   }
 }
 walk('.');
-for (const name of ['carnation-guide.json','factory-demonstrations.json','orchid-locales.json','strawberry-locales.json']) review('data/'+name);
-for (const name of ['generate-seo-authority-pages.mjs','sync-orchid-guide.mjs','sync-factory-demonstrations.mjs','sync-localized-trust-pages.mjs','generate-cn-site.mjs','normalize-site-content.mjs']) review('scripts/'+name);
+for (const name of ['carnation-guide.json','factory-demonstrations.json','orchid-locales.json','strawberry-locales.json','model-page-locales.json']) review('data/'+name);
+for (const name of ['generate-seo-authority-pages.mjs','generate-model-pages.mjs','sync-orchid-guide.mjs','sync-factory-demonstrations.mjs','sync-localized-trust-pages.mjs','generate-cn-site.mjs','normalize-site-content.mjs']) review('scripts/'+name);
