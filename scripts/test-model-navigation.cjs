@@ -50,12 +50,19 @@ async function check(lang, search, hash, expected, initialMessage = '') {
   }
   assert.equal(fields.length, 1);
   assert.equal(fields[0].value, expected);
+  const quotation = new URLSearchParams(hash.slice(1)).get('purpose') === 'quote';
+  const purpose = form.children.find(child => child.name === 'request_type');
+  assert.equal(purpose?.value, quotation ? 'quotation' : undefined);
   assert.equal(form.children[0].children[0].href, prefix + '/products/' + expected.toLowerCase() + '/');
   assert.equal(form.children[0].children[0].textContent, expected);
-  assert.equal(message.value, initialMessage || (locales[lang]?.inquiry || (lang === 'zh-CN'
+  if (quotation && !initialMessage) {
+    assert.ok(message.value.includes(expected));
+    assert.ok(!message.value.includes('undefined'));
+    assert.ok(message.value.includes({en:'Please quote', 'zh-CN':'请提供', es:'Solicito una oferta', ar:'أطلب عرض سعر'}[lang]));
+  } else assert.equal(message.value, initialMessage || (locales[lang]?.inquiry || (lang === 'zh-CN'
     ? '我想了解 {model} 的样品与适配。作物：\n穴盘或支撑件：\n目的地：\n预计数量：'
     : 'Please help me evaluate {model}.\nCrop:\nTray or holder:\nDestination:\nExpected quantity:')).replace('{model}', expected));
-  for (const link of links.slice(0, 4)) assert.equal(new URL(link.href, 'https://www.mccsgrowingmedia.com').hash, '#model=' + expected);
+  for (const link of links.slice(0, 4)) assert.equal(new URL(link.href, 'https://www.mccsgrowingmedia.com').hash, '#model=' + expected + (quotation ? '&purpose=quote' : ''));
   assert.equal(external.href, 'https://example.com/contact/');
 }
 
@@ -96,6 +103,8 @@ async function checkImages(lang) {
     await checkImages(lang);
     await check(lang, '?utm_source=price_list&utm_medium=pdf', '#model=CF-128B', 'CF-128B');
     await check(lang, '?utm_source=price_list&utm_medium=qr', '#model=CF-2735', 'CF-2735');
+    await check(lang, '?utm_source=price_list&utm_medium=pdf', '#model=CF-128B&purpose=quote', 'CF-128B');
+    await check(lang, '', '#model=CF-128B&purpose=quote', 'CF-128B', 'Buyer-entered quotation requirements');
     await check(lang, '?model=CF-060', '', 'CF-060');
     await check(lang, '?model=CF-060', '#model=CF-128', 'CF-060');
     await check(lang, '?model=unknown', '#model=CF-128', 'CF-128');
@@ -104,6 +113,6 @@ async function checkImages(lang) {
     await check(lang, '?model=%3Cscript%3E', '#model=unknown', null);
     await check(lang, '', '', null);
   }
-  console.log('PASS: 36 four-language inquiry cases; campaign/hash coexistence, model priority, allowlist, buyer text and language links.');
+  console.log('PASS: 44 four-language inquiry cases; campaign/hash coexistence, quotation intent, model priority, allowlist, buyer text and language links.');
   console.log('PASS: four-language catalog image links remain accessible and stable after re-render.');
 })().catch(error => { console.error(error); process.exitCode = 1; });

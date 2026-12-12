@@ -64,9 +64,9 @@ ${tracking}<script type="application/ld+json">${JSON.stringify({'@context':'http
   fs.mkdirSync(path.dirname(file(route(l))), {recursive:true});
   fs.writeFileSync(file(route(l)),html);
   const entry = `<!-- carnation-guide:start --><section class="section"><div class="container carnation-entry"><div><p class="section-label">${escape(l.category)}</p><h2><a href="${route(l)}">${escape(l.title)}</a></h2><p>${escape(l.lead)}</p><a href="${route(l)}">${escape(l.open)}</a></div><a class="carnation-entry-photo" href="${route(l)}">${photo(l)}</a></div></section><!-- carnation-guide:end -->`;
-  let index = fs.readFileSync(file(`${l.prefix}/insights/`),'utf8').replace(marker,'');
+  let index = fs.readFileSync(file(`${l.prefix}/insights/`),'utf8');
   if (!index.includes('/assets/carnation-guide.css')) index = index.replace('</head>','<link rel="stylesheet" href="/assets/carnation-guide.css"></head>');
-  index = index.replace('</main>',entry + '</main>');
+  index = index.match(marker) ? index.replace(marker,entry) : index.replace('</main>',entry + '</main>');
   fs.writeFileSync(file(`${l.prefix}/insights/`),index);
 }
 const manifestFile = path.join(root,'assets/language-routes.json');

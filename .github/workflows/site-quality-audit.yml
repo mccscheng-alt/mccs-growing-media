@@ -31,6 +31,8 @@ jobs:
           node scripts/sync-factory-demonstrations.mjs
           node scripts/sync-orchid-guide.mjs
           node scripts/sync-carnation-guide.mjs
+          node scripts/sync-core-buyer-journey.mjs
+          node scripts/review-buyer-copy.mjs
           node scripts/sync-consent-mode.mjs
           python scripts/optimize-image-markup.py
           untracked="$(git ls-files --others --exclude-standard)"
@@ -41,6 +43,8 @@ jobs:
           git diff --exit-code
       - name: Audit public pages
         run: python scripts/audit-site.py
+      - name: Test core buyer journeys and editorial boundaries
+        run: node scripts/test-core-buyer-journey.cjs
       - name: Audit JSON-LD inventory
         run: node scripts/audit-json-ld.mjs --strict
       - name: Test form protection and lead tracking
