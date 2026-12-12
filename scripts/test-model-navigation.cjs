@@ -20,7 +20,9 @@ async function check(lang, search, hash, expected, initialMessage = '') {
   const prefix = lang === 'en' ? '' : '/' + (lang === 'zh-CN' ? 'cn' : lang);
   const form = element('FORM');
   const message = { value: initialMessage };
-  form.querySelector = selector => selector === '[name="message"]' ? message : null;
+  const subject = {value:'Sample Request'};
+  const submit = element('BUTTON');
+  form.querySelector = selector => ({'[name="message"]':message, '[name="_subject"]':subject, 'button[type="submit"]':submit})[selector];
   const links = ['', '/cn', '/es', '/ar'].map(prefix => {
     const link = element('A');
     link.href = prefix + '/contact/';
@@ -53,6 +55,8 @@ async function check(lang, search, hash, expected, initialMessage = '') {
   const quotation = new URLSearchParams(hash.slice(1)).get('purpose') === 'quote';
   const purpose = form.children.find(child => child.name === 'request_type');
   assert.equal(purpose?.value, quotation ? 'quotation' : undefined);
+  assert.equal(subject.value, quotation ? 'MCCS Quotation Request: ' + expected : 'Sample Request');
+  assert.equal(submit.textContent, quotation ? {en:'Request Quote','zh-CN':'提交报价请求',es:'Solicitar cotización',ar:'طلب عرض سعر'}[lang] : '');
   assert.equal(form.children[0].children[0].href, prefix + '/products/' + expected.toLowerCase() + '/');
   assert.equal(form.children[0].children[0].textContent, expected);
   if (quotation && !initialMessage) {

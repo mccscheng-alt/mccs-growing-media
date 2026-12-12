@@ -135,7 +135,7 @@
     if (!submitButton) return;
     submitButton.disabled = active || Boolean(turnstileSiteKey && !verificationToken);
     submitButton.setAttribute('aria-busy', String(active));
-    submitButton.textContent = active ? copy.sending : submitButtonLabel;
+    submitButton.textContent = active ? copy.sending : (submitButton.dataset?.quoteLabel || submitButtonLabel);
   };
 
   const showSuccess = () => {

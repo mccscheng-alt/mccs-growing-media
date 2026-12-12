@@ -76,6 +76,14 @@
       const purpose = document.createElement('input');
       purpose.type = 'hidden'; purpose.name = 'request_type'; purpose.value = 'quotation';
       form.appendChild(purpose);
+      const subject = form.querySelector('[name="_subject"]');
+      if (subject) subject.value = 'MCCS Quotation Request: ' + model;
+      const submit = form.querySelector('button[type="submit"]');
+      if (submit) {
+        const labels = {en:'Request Quote', cn:'提交报价请求', es:'Solicitar cotización', ar:'طلب عرض سعر'};
+        submit.setAttribute('data-quote-label', labels[locale] || labels.en);
+        if (submit.getAttribute('aria-busy') !== 'true') submit.textContent = labels[locale] || labels.en;
+      }
     }
     const context = document.createElement('p');
     context.className = 'model-request-context';
