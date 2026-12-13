@@ -3,9 +3,14 @@
 ## Current Rollout State
 
 The shared contact-form script supports Cloudflare Turnstile on `/contact/`,
-`/cn/contact/`, `/es/contact/` and `/ar/contact/`. The public site key is currently
-blank, so this change does **not** activate CAPTCHA yet. Keep the PR as a draft
-until a real key, Formspree configuration and end-to-end checks are ready.
+`/cn/contact/`, `/es/contact/` and `/ar/contact/`. The shared public key belongs to
+the **MCCS Growing Media Contact** Managed widget. The allowed root hostname
+`mccsgrowingmedia.com` covers `www.mccsgrowingmedia.com` as well. Localhost and
+Vercel preview domains are not production hostnames.
+
+Deploy the frontend via owner-reviewed PR first. Check the live widget on the
+production hostname before switching Formspree. The public key alone does not
+establish that server verification is active or that inquiries are delivered.
 
 Client validation and the honeypot remain supplemental. Only Formspree's
 server-side CAPTCHA enforcement protects the public endpoint from direct POSTs.
@@ -19,7 +24,8 @@ server-side CAPTCHA enforcement protects the public endpoint from direct POSTs.
    `assets/form-protection.js`. The four languages share this one setting.
 3. Keep the secret key outside Git, chat, browser screenshots and frontend code.
    The account owner enters it directly into the existing Formspree form's
-   Settings > CAPTCHA > Adjust settings > Cloudflare Turnstile.
+   Settings > Spam Protection > CAPTCHA > Settings. Enable CAPTCHA status, select
+   Cloudflare Turnstile and save the matching secret only after the live check.
 4. Do not save/enable a different server-side CAPTCHA until the matching frontend
    is deployed. A mismatched provider/key can reject genuine buyer inquiries.
    Coordinate the short cutover window, verify immediately, and keep email and

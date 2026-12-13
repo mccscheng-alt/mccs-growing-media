@@ -4,7 +4,7 @@
   if (!form) return;
 
   // Public widget key only. Coordinate Formspree server enforcement as documented in docs/form-verification.md.
-  const turnstileSiteKey = '';
+  const turnstileSiteKey = '0x4AAAAAAGsdR6IgPNJzOohl';
   const language = (document.documentElement.lang || 'en').toLowerCase().split('-')[0];
   const messages = {
     en: {

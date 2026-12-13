@@ -122,7 +122,8 @@ function createHarness({
   return harness;
 }
 
-const protectedForm = (options = {}) => createHarness({ siteKey: 'public-unit-test-key', ...options });
+const widgetKey = configuredKey || 'public-unit-test-key';
+const protectedForm = (options = {}) => createHarness({ siteKey: widgetKey, ...options });
 
 (async () => {
   const success = createHarness();
@@ -194,6 +195,7 @@ const protectedForm = (options = {}) => createHarness({ siteKey: 'public-unit-te
   for (const lang of ['en', 'es', 'ar', 'zh-CN']) {
     const localized = protectedForm({ lang });
     localized.finishLoading();
+    assert.equal(localized.widgetOptions.sitekey, widgetKey);
     assert.equal(localized.widgetOptions.language, lang);
     for (const callback of ['expired-callback', 'timeout-callback', 'error-callback']) {
       localized.verify();
@@ -203,6 +205,10 @@ const protectedForm = (options = {}) => createHarness({ siteKey: 'public-unit-te
       assert.equal(localized.fetchCalls.length, 0);
       assert.equal(localized.fields.message.value.includes('propagation'), true);
     }
+    localized.verify('fresh-token');
+    await localized.submit();
+    assert.equal(localized.fetchCalls[0][1].body.get('cf-turnstile-response'), 'fresh-token');
+    assert.ok(!JSON.stringify(localized.gtagCalls).includes('fresh-token'));
   }
 
   const expired = protectedForm();
