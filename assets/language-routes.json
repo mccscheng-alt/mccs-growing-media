@@ -2915,5 +2915,93 @@
       "label": "AR",
       "href": "/ar/insights/carnation-cutting-propagation-plugs/"
     }
+  ],
+  "/insights/cannabis-cuttings-day-14/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/insights/cannabis-cuttings-day-14/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/insights/cannabis-cuttings-day-14/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/insights/cannabis-cuttings-day-14/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/insights/cannabis-cuttings-day-14/"
+    }
+  ],
+  "/cn/insights/cannabis-cuttings-day-14/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/insights/cannabis-cuttings-day-14/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/insights/cannabis-cuttings-day-14/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/insights/cannabis-cuttings-day-14/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/insights/cannabis-cuttings-day-14/"
+    }
+  ],
+  "/es/insights/cannabis-cuttings-day-14/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/insights/cannabis-cuttings-day-14/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/insights/cannabis-cuttings-day-14/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/insights/cannabis-cuttings-day-14/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/insights/cannabis-cuttings-day-14/"
+    }
+  ],
+  "/ar/insights/cannabis-cuttings-day-14/": [
+    {
+      "locale": "en",
+      "label": "EN",
+      "href": "/insights/cannabis-cuttings-day-14/"
+    },
+    {
+      "locale": "cn",
+      "label": "中文",
+      "href": "/cn/insights/cannabis-cuttings-day-14/"
+    },
+    {
+      "locale": "es",
+      "label": "ES",
+      "href": "/es/insights/cannabis-cuttings-day-14/"
+    },
+    {
+      "locale": "ar",
+      "label": "AR",
+      "href": "/ar/insights/cannabis-cuttings-day-14/"
+    }
   ]
 }
