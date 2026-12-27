@@ -33,7 +33,7 @@ for (const l of content.locales) {
   const url = site + route(l);
   const graph = [operator, {
     '@type':'Article', '@id':url + '#article', headline:l.title, description:l.description,
-    inLanguage:l.lang, datePublished:content.date, dateModified:content.date,
+    inLanguage:l.lang, datePublished:content.date, dateModified:content.updated,
     mainEntityOfPage:url, image:[site + content.image], citation:content.source,
     author:{'@id':operator['@id']}, publisher:{'@id':operator['@id']}
   }, {
@@ -53,10 +53,10 @@ for (const l of content.locales) {
 ${tracking}<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c')}</script>
 </head><body class="yunnan-article carnation-guide">${header}<main><article class="container yunnan-story">
 <header class="yunnan-heading"><a href="${l.prefix}/insights/">${escape(l.insights)}</a><p class="section-label">${escape(l.category)}</p><h1>${escape(l.title)}</h1><p>MCCS Growing Media · <time datetime="${content.date}">${content.date}</time></p><p class="lead">${escape(l.lead)}</p></header>
-<figure class="carnation-photo"><a href="${content.image}">${photo(l,true)}</a><figcaption>${escape(l.caption)}</figcaption></figure>
+<figure class="carnation-photo"><a href="${content.image}">${photo(l,true)}</a><figcaption>${escape(l.caption)} <a href="${content.image}">${escape(l.view)}</a></figcaption></figure>
 <section><h2>${escape(l.sourceLabel)}</h2><p>${escape(l.sourceText)}</p><p><a href="${content.source}" target="_blank" rel="noopener">Eco Plug</a></p></section>
 <section><h2>${escape(l.observedTitle)}</h2><ul>${l.observed.map(s=>`<li>${escape(s)}</li>`).join('')}</ul><h2>${escape(l.limitsTitle)}</h2><p>${escape(l.limits)}</p></section>
-<section><h2>${escape(l.trialTitle)}</h2><p>${escape(l.trialIntro)}</p><ul>${l.checks.map(s=>`<li>${escape(s)}</li>`).join('')}</ul></section>
+<section><h2>${escape(l.trialTitle)}</h2><p>${escape(l.trialIntro)}</p><ul>${l.checks.map(s=>`<li>${escape(s)}</li>`).join('')}</ul><h3>${escape(l.metric)}</h3><p>${escape(l.result)}</p></section>
 <section><h2>${escape(l.modelsTitle)}</h2><p>${escape(l.modelsText)}</p><p><a href="${l.prefix}/products/cf-128b/">CF-128B</a> · <a href="${l.prefix}/products/cf-3038/">CF-3038</a></p><p><a href="${l.prefix}/insights/cutting-propagation-root-observations/">${escape(l.related)}</a></p></section>
 <section><h2>${escape(l.faqTitle)}</h2>${l.faqs.map(([q,a])=>`<details><summary>${escape(q)}</summary><p>${escape(a)}</p></details>`).join('')}</section>
 <section class="yunnan-cta"><h2>${escape(l.ctaTitle)}</h2><p>${escape(l.ctaText)}</p><div class="hero-actions"><a class="btn btn-primary" href="${l.prefix}/contact/#quoteForm">${escape(l.sample)}</a><a class="btn btn-outline" href="${l.prefix}/products/">${escape(l.compare)}</a><a href="${l.prefix}/sample-shipping/">${escape(l.shipping)}</a></div></section>

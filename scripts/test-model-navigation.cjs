@@ -16,13 +16,16 @@ function element(tagName) {
   };
 }
 
-async function check(lang, search, hash, expected, initialMessage = '') {
+async function check(lang, search, hash, expected, initialMessage = '', projectChoice) {
   const prefix = lang === 'en' ? '' : '/' + (lang === 'zh-CN' ? 'cn' : lang);
   const form = element('FORM');
   const message = { value: initialMessage };
+  const application = {selectedIndex: 0, options: ['Hydroponic growing','Private label retail pack','Empaque retail de marca privada'].map(value => ({value}))};
+  let scrolled = false;
+  form.scrollIntoView = () => { scrolled = true; };
   const subject = {value:'Sample Request'};
   const submit = element('BUTTON');
-  form.querySelector = selector => ({'[name="message"]':message, '[name="_subject"]':subject, 'button[type="submit"]':submit})[selector];
+  form.querySelector = selector => ({'[name="application"]':application,'[name="message"]':message, '[name="_subject"]':subject, 'button[type="submit"]':submit})[selector];
   const links = ['', '/cn', '/es', '/ar'].map(prefix => {
     const link = element('A');
     link.href = prefix + '/contact/';
@@ -43,6 +46,9 @@ async function check(lang, search, hash, expected, initialMessage = '') {
     fetch: async url => ({ ok: true, json: async () => url.includes('model-pages.json') ? models : locales })
   });
   await new Promise(resolve => setImmediate(resolve));
+  assert.equal(application.value, projectChoice);
+  assert.equal(scrolled, Boolean(projectChoice));
+  assert.equal(Boolean(message.placeholder), Boolean(projectChoice));
   const fields = form.children.filter(child => child.name === 'requested_model');
   if (!expected) {
     assert.equal(fields.length, 0);
@@ -117,6 +123,12 @@ async function checkImages(lang) {
     await check(lang, '?model=%3Cscript%3E', '#model=unknown', null);
     await check(lang, '', '', null);
   }
-  console.log('PASS: 44 four-language inquiry cases; campaign/hash coexistence, quotation intent, model priority, allowlist, buyer text and language links.');
+  await check('en', '', '#project=oem', null, '', 'Private label retail pack');
+  await check('es', '', '#project=oem', null, '', 'Empaque retail de marca privada');
+  await check('en', '', '#project=hydroponics', null, '', 'Hydroponic growing');
+  await check('en', '', '#project=oem', null, 'Existing text');
+  await check('en', '', '#project=oem&model=CF-060', 'CF-060');
+  await check('en', '', '#project=unknown', null);
+  console.log('PASS: 50 four-language inquiry cases; campaign/hash coexistence, quotation intent, model priority, allowlist, buyer text and language links.');
   console.log('PASS: four-language catalog image links remain accessible and stable after re-render.');
 })().catch(error => { console.error(error); process.exitCode = 1; });

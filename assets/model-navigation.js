@@ -2,6 +2,32 @@
   const chinese = document.documentElement.lang.toLowerCase().startsWith('zh');
   const locale = chinese ? 'cn' : document.documentElement.lang.toLowerCase().split('-')[0];
   const prefix = locale === 'en' ? '' : '/' + locale;
+  // Keep model-specific and document requests independent of campaign links.
+  const params = new URLSearchParams(location.search);
+  const fragment = new URLSearchParams(location.hash.slice(1));
+  const project = fragment.get('project');
+  const contact = document.getElementById('quoteForm');
+  if (contact && project && !params.has('model') && !params.has('document') &&
+      !fragment.has('model')) {
+    const application = contact.querySelector('[name="application"]');
+    const message = contact.querySelector('[name="message"]');
+    const briefs = {
+      en: {
+        oem: ['Private label retail pack', 'CF model or tray size, units per pack, pack count, label language and destination'],
+        hydroponics: ['Hydroponic growing', 'Crop, holder opening and depth, water source, sample quantity, destination city and country']
+      },
+      es: {
+        oem: ['Empaque retail de marca privada', 'Modelo CF o medidas de la charola, unidades por paquete, número de paquetes, idioma y destino']
+      }
+    };
+    const brief = briefs[locale]?.[project];
+    if (Array.isArray(brief) && application?.selectedIndex === 0 && message && !message.value &&
+        Array.from(application.options).some(option => option.value === brief[0])) {
+      application.value = brief[0];
+      message.placeholder = brief[1];
+      contact.scrollIntoView({block: 'start'});
+    }
+  }
   Promise.all(['/assets/model-pages.json','/assets/model-card-locales.json'].map(url=>fetch(url).then(response=>{
     if (!response.ok) throw new Error('Model information unavailable');
     return response.json();

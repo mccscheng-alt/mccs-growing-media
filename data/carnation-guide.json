@@ -1,5 +1,6 @@
 {
   "slug": "carnation-cutting-propagation-plugs",
+  "updated": "2026-12-27",
   "date": "2026-12-10",
   "source": "https://www.ecopluggrow.com/growing-cases/",
   "imageSource": "https://www.ecopluggrow.com/wp-content/uploads/2026/10/Eco_Plug_Carnation_Roots_01.jpg",
@@ -9,11 +10,14 @@
   "locales": [
     {
       "lang": "en", "prefix": "", "label": "EN", "dir": "ltr",
-      "title": "Carnation Cutting Plugs: Root Photos and Nursery Trial Checklist",
+      "title": "Carnation Cutting Plugs: Root Photo and Nursery Trial Checklist",
       "description": "Review a manufacturing-partner photo of a rooted carnation cutting, distinguish visible roots from trial evidence, and prepare a molded-plug sample evaluation.",
       "category": "Cuttings propagation", "insights": "Insights",
       "lead": "Explore a rooted carnation cutting in a molded plug, with practical checks for tray handling, root distribution and nursery sample evaluation.",
       "alt": "Hand-held carnation cutting identified by the manufacturing partner, with white roots visible along an intact molded substrate plug",
+      "view": "View the full-size root photo",
+      "metric": "How to report rooting results",
+      "result": "Set a rooting criterion before the trial. On each assessment date, report the number of rooted cuttings out of all cuttings assessed in each group. Record the original group size and any exclusions. Count survival after transplant separately.",
       "caption": "Manufacturing-partner nursery photograph showing roots along the plug sides and base. CF model not recorded.",
       "sourceLabel": "Photo source and scope", "sourceText": "Eco Plug's manufacturing-partner growing-cases gallery identifies this plant as a carnation cutting. MCCS has adapted the sourcing discussion for buyers. The capture date, cultivar, batch size, rooting duration and nursery conditions were not supplied with this record; the publication date below is not the photo date.",
       "observedTitle": "What the photograph shows", "observed": [
@@ -47,6 +51,9 @@
       "category": "扦插繁殖", "insights": "育苗文章",
       "lead": "查看康乃馨扦插苗的基质块形态与可见根系，并了解穴盘操作、根系观察和苗圃试用的评估要点。",
       "alt": "制造合作方标注的康乃馨扦插苗手持近照，完整成型基质块侧面与底部可见白色根系",
+      "view": "查看根系原图",
+      "metric": "如何记录生根结果",
+      "result": "试用前先约定生根判定标准。每次检查时，按组记录日期、检查株数和其中已生根的株数，同时列出初始株数及剔除原因。移栽后的成活情况另行统计。",
       "caption": "制造合作方苗圃实拍：成型基质块外露侧面与底部可见根系。该照片未标明对应的 CF 型号。",
       "sourceLabel": "图片来源与适用范围", "sourceText": "制造合作方 Eco Plug 的应用图库将这株植物标注为康乃馨扦插苗。MCCS 据此整理面向采购者的选型说明。该记录未附拍摄日期、品种、批量、生根周期或苗圃环境；下方文章发布日期并非照片拍摄日期。",
       "observedTitle": "照片中能看到什么", "observed": [
@@ -80,6 +87,9 @@
       "category": "Propagación por esquejes", "insights": "Artículos",
       "lead": "Observe un esqueje de clavel enraizado en un plug moldeado y prepare una evaluación de muestras centrada en la bandeja, las raíces y la manipulación.",
       "alt": "Esqueje identificado como clavel por el fabricante asociado, sostenido en la mano, con raíces blancas visibles alrededor de un plug moldeado intacto",
+      "view": "Ver la foto de las raíces a tamaño completo",
+      "metric": "Cómo registrar el enraizamiento",
+      "result": "Defina el criterio de enraizamiento antes de la prueba. Para cada fecha y grupo, anote cuántos esquejes evaluó y cuántos tenían raíces según ese criterio. Indique el tamaño inicial del grupo y las exclusiones. Registre por separado la supervivencia después del trasplante.",
       "caption": "Fotografía del vivero del fabricante asociado: raíces visibles en los lados expuestos y la base del plug. La imagen no identifica un modelo CF.",
       "sourceLabel": "Fuente y alcance de la fotografía", "sourceText": "La galería de aplicaciones de Eco Plug, fabricante asociado, identifica esta planta como un esqueje de clavel. MCCS ha preparado una explicación para compradores. El registro no incluye fecha de captura, variedad, tamaño del lote, duración del enraizamiento ni condiciones del vivero; la fecha de publicación del artículo no es la fecha de la fotografía.",
       "observedTitle": "Qué muestra la fotografía", "observed": [
@@ -113,6 +123,9 @@
       "category": "الإكثار بالعقل", "insights": "المقالات",
       "lead": "شاهد عقلة قرنفل متجذرة في قالب مصبوب، مع نقاط عملية لتقييم توافق الصينية وتوزيع الجذور ومناولة العينات في المشتل.",
       "alt": "عقلة حددها شريك التصنيع على أنها قرنفل، ممسوكة باليد مع جذور بيضاء ظاهرة على قالب وسط زراعة متماسك",
+      "view": "عرض صورة الجذور بالحجم الكامل",
+      "metric": "كيف تُسجَّل نتائج التجذير؟",
+      "result": "حدّد معيار التجذير قبل التجربة. في كل موعد تقييم، سجّل لكل مجموعة عدد العقل التي فحصتها وعدد العقل التي استوفت المعيار. اذكر العدد الأصلي وأسباب الاستبعاد، وسجّل بقاء النباتات بعد الشتل بشكل مستقل.",
       "caption": "صورة من مشتل شريك التصنيع: جذور ظاهرة على الجوانب المكشوفة وقاعدة القالب. لا تحدد الصورة طراز CF المستخدم.",
       "sourceLabel": "مصدر الصورة ونطاقها", "sourceText": "يعرّف معرض التطبيقات لدى شريك التصنيع Eco Plug هذه النبتة بأنها عقلة قرنفل. أعدت MCCS شرحاً للمشترين. لا يرفق السجل تاريخ التصوير أو الصنف أو حجم الدفعة أو مدة التجذير أو ظروف المشتل؛ تاريخ نشر المقال ليس تاريخ التقاط الصورة.",
       "observedTitle": "ما الذي تظهره الصورة؟", "observed": [

@@ -95,7 +95,7 @@ function articlePage(route, enPath, title, description, h1, intro, sections) {
 }
 
 const articlePages = [
-  ["insights/hydroponic-grow-plug-guide", "/insights/hydroponic-grow-plug-guide/", "水培育苗块采购与测试指南｜MCCS", "从穴盘、吸水、根区操作和移栽流程评估塑形椰糠泥炭育苗块。", "水培育苗块采购与测试指南", "先定义种植系统，再比较基质块。", [["记录生产基线", "记录作物、穴盘、定植孔、营养液、灌溉、移栽时间和当前基质。"], ["检查干态与湿态匹配", "分别记录收到样品时和按约定方法吸水后的尺寸、稳定性与排水情况。"], ["进行对照试验", "保持作物、光照、营养、灌溉和记录时间一致，再比较候选基质与当前基质。"], ["连接采购决定", "把作物表现、操作、包装和文件一起纳入批量采购决定。"]]],
+  // The hydroponic guide is maintained directly alongside its other language versions.
   ["insights/substrate-plug-ec-ph-testing-protocol", "/insights/substrate-plug-ec-ph-testing-protocol/", "基质块 EC 与 pH 测试协议｜MCCS", "统一样品、提取比例、用水、仪器和记录条件，获得可比较的基质 EC 与 pH 数据。", "基质块 EC 与 pH 测试协议", "检测方法不同，数字不能直接比较。", [["定义样品", "记录型号、批次、取样数量、干湿状态和取样位置。"], ["固定提取方法", "在记录中写明基质与水的比例、用水 EC、浸泡或振荡时间和温度。"], ["校准仪器", "按仪器要求校准 EC 与 pH 计，并记录校准液和日期。"], ["报告完整条件", "结果旁必须保留单位、方法、温度、重复次数和样品标识。"]]],
   ["applications/automated-transplanter-grow-plugs", "/applications/automated-transplanter-grow-plugs/", "自动移栽机基质块测试指南｜MCCS", "验证塑形基质块与自动移栽机、夹爪、穴盘和含水状态的兼容性。", "自动移栽机基质块测试", "机器兼容性必须通过实际产线测试确认。", [["确认几何尺寸", "记录穴盘开口、深度、锥度、排水结构和干湿态基质块尺寸。"], ["记录含水状态", "夹取表现与含水率有关，测试时必须记录吸水方法和等待时间。"], ["分阶段提高速度", "依次进行人工夹取、低速循环、目标速度和重复运行。"], ["分类记录失败", "分别记录漏抓、变形、掉块、错位和穴盘阻塞，不只记录一个总失败率。"]]],
   ["applications/hydroponic-lettuce-grow-plugs", "/applications/hydroponic-lettuce-grow-plugs/", "水培生菜与 PFAL 基质试验｜MCCS", "结合公开研究设计水培生菜和植物工厂基质块本地对照试验。", "水培生菜与 PFAL 基质试验", "公开研究用于设计测试，不替代设施自己的验证。", [["统一试验条件", "对照组和候选基质使用相同品种、播种日期、光照、营养液和记录周期。"], ["记录育苗过程", "记录出苗整齐度、吸水、表面状态、根区和移栽操作。"], ["连接灌溉数据", "把每次供水和营养液记录与作物观察放在同一时间轴。"], ["审慎使用论文", "阅读研究的具体处理和条件，不把单项结果写成所有作物和设施的保证。"]]],

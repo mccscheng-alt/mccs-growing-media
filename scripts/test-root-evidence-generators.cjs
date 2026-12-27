@@ -20,6 +20,10 @@ try {
   fs.copyFileSync(path.join(root, 'data/products.json'), path.join(tempRoot, 'data/products.json'));
   fs.copyFileSync(path.join(root, 'data/factory-demonstrations.json'), path.join(tempRoot, 'data/factory-demonstrations.json'));
   fs.copyFileSync(path.join(root, 'scripts/sync-factory-demonstrations.mjs'), path.join(tempRoot, 'scripts/sync-factory-demonstrations.mjs'));
+  const guide = 'cn/insights/hydroponic-grow-plug-guide/index.html';
+  const original = fs.readFileSync(path.join(root, guide), 'utf8');
+  fs.mkdirSync(path.dirname(path.join(tempRoot, guide)), { recursive: true });
+  fs.writeFileSync(path.join(tempRoot, guide), original);
   for (const script of ['generate-cn-site.mjs', 'generate-seo-authority-pages.mjs']) {
     fs.copyFileSync(path.join(root, 'scripts', script), path.join(tempRoot, 'scripts', script));
     generate(script);
@@ -49,10 +53,12 @@ try {
   assert.ok(greenhouse.includes('href="/contact/"'));
   assert.equal(greenhouse.includes('href="/contact/#quoteForm"'), false);
 
+  assert.ok(cn.includes('href="/cn/insights/hydroponic-grow-plug-guide/"'));
   const firstCn = cn;
   const firstCannabis = cannabis;
   generate('generate-cn-site.mjs');
   generate('generate-seo-authority-pages.mjs');
+  assert.equal(fs.readFileSync(path.join(tempRoot, guide), 'utf8'), original);
   assert.equal(fs.readFileSync(path.join(tempRoot, 'cn/insights/index.html'), 'utf8'), firstCn);
   assert.equal(fs.readFileSync(path.join(tempRoot, 'applications/cannabis-clone-propagation-plugs/index.html'), 'utf8'), firstCannabis);
   console.log('PASS: source generators preserve root photo entry, schema and scoped quote-form links across repeated regeneration.');
