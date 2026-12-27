@@ -103,7 +103,7 @@ function itemList(language, originPath) {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     '@id': `https://www.mccsgrowingmedia.com${originPath}#model-list`,
-    name: language === 'zh-CN' ? 'MCCS CF 系列产品型号目录' : 'MCCS CF Series model catalog',
+    name: language === 'zh-CN' ? 'MCCS CF 系列产品型号目录' : language === 'es' ? 'Catálogo de modelos MCCS de la serie CF' : 'MCCS CF Series model catalog',
     numberOfItems: products.length,
     itemListOrder: 'https://schema.org/ItemListOrderAscending',
     subjectOf: evidenceAnchors,
